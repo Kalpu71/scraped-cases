@@ -1,0 +1,119 @@
+{
+  "case_details": {
+    "filing_number": "FAO /91/2022",
+    "filing_date": "14-03-2022",
+    "registration_number": "FAO /91/2022",
+    "registration_date": "15-03-2022",
+    "cnr_number": "ODHC01-016769-2022"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--Disposed Off",
+    "coram": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "state": "ORISSA",
+    "district": "Khordha"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) INDRAMANI SAHOO    Advocate- DILLIP KUMAR MOHAPATRA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF ODISHA      2)  STATE OF ODISHA3)  DIRECTOR HIGHER SECONDARY EDUCATION ODISHA4)  G.B OF BAHUGRAM JR. COLLEGE"
+    }
+  ],
+  "acts": {
+    "act_title": "ORISSA EDUCATION (AMENDMENT) ACT, 1994",
+    "section": "24(C)"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Weekly Daily",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-07-2023",
+      "purpose_of_hearing": "FOR HEARING U/O.XLI.R-11,C.P.C."
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "business_on_date": "04-09-2025",
+      "hearing_date": "04-09-2025",
+      "purpose_of_hearing": "Revoked"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "FAO/91/2022",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "order_date": "25-07-2023"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "FAO/91/2022",
+      "date_of_receiving": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "filed_by": "25-07-2023",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "15-03-2022",
+      "objection": "All Objections are Complied",
+      "compliance_date": "15-03-2022",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "ODHC010167692022"
+}

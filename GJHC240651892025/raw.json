@@ -1,0 +1,138 @@
+{
+  "case_details": {
+    "filing_number": "SCA /28518/2025",
+    "filing_date": "06-09-2025",
+    "registration_number": "SCA /14863/2025",
+    "registration_date": "01-11-2025",
+    "cnr_number": "GJHC24-065189-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--26-DISMISSED  @ ADM.STAGE",
+    "coram": "HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+    "bench_type": "SINGLE",
+    "judicial_branch": "JUDICIAL",
+    "state": "GUJARAT",
+    "district": "ANAND"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER    Advocate- GOVERNMENT PLEADER(1)"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) CONTROLLING AUTHORITY, ANAND UNDER PAYMENT OF GRATUITY ACT, 1972    Advocate - NOTICE SERVED(4)      2)  NATUBHAI AMBALAL PADHIYAAR    Advocate-NOTICE SERVED(4)"
+    }
+  ],
+  "acts": {
+    "act_title": "CONSTITUTION OF INDIA",
+    "section": "226"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "136-FOR REMOVAL OF OFFICE OBJECTIONS"
+    },
+    {
+      "cause_list_type": "OFFICE OBJECTIONS BOARD",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-09-2025",
+      "purpose_of_hearing": "3600-FRESH MATTERS"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "SCA/28518/2025",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "order_date": "12-09-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "SCA/28518/2025",
+      "judge": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "order_date": "06-10-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "SCA/14863/2025",
+      "judge": "HONOURABLE THE CHIEF JUSTICE MS. JUSTICE SONIA GOKANI,HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+      "order_date": "07-11-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "SCA/14863/2025",
+      "judge": "HONOURABLE THE CHIEF JUSTICE MS. JUSTICE SONIA GOKANI,HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "1",
+      "document_no": "1",
+      "date_of_receiving": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER(1)",
+      "document_filed": "MEMO"
+    },
+    {
+      "srno": "2",
+      "document_no": "2",
+      "date_of_receiving": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER(1)",
+      "document_filed": "APPEARANCE NOTE"
+    },
+    {
+      "srno": "3",
+      "document_no": "3",
+      "date_of_receiving": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER(1)",
+      "document_filed": "CERTIFIED COPY"
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "08-09-2025",
+      "objection": "1) 23. WHETHER COPIES ARE TRUE COPIES SO SIGNED BY ADVOCATE ? (STAIN ON CORNER OF EVENTS PAGES)",
+      "compliance_date": "08-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "srno": "2",
+      "scrunity_date": "28-10-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "GJHC240651892025"
+}

@@ -1,0 +1,87 @@
+{
+  "cnr": "WBCHCJ0009572026",
+  "filing": {
+    "filing_date": "26-02-2026",
+    "filing_number": "CO/29/2026"
+  },
+  "registration": {
+    "registration_date": "26-02-2026",
+    "registration_number": "CO/29/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "RULE SECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "West Bengal",
+    "district": "JALPAIGURI",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "02-03-2026"
+  },
+  "petitioners": [
+    {
+      "name": "SANTOSH KUMAR MOHANTY",
+      "advocates": [
+        "DIGANTA GHOSH"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "NASIR AHAMED",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Code of Civil Procedure Act, 1908",
+      "section": "N/A"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "purpose": "CIVIL MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-03-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "purpose": "NEW MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "CO/29/2026",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "order_date": "02-03-2026"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CO/29/2026",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "26-02-2026",
+      "objection": "All Objections are Complied"
+    }
+  ]
+}

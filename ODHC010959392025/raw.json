@@ -1,0 +1,108 @@
+{
+  "case_details": {
+    "filing_number": "WP(C) /55177/2025",
+    "filing_date": "29-12-2025",
+    "registration_number": "WP(C) /1420/2026",
+    "registration_date": "13-01-2026",
+    "cnr_number": "ODHC01-095939-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Disposed Off",
+    "coram": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "state": "ORISSA",
+    "district": "Balangir"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) JAYANTI PADHAN    Advocate- BANSHIDHAR SATAPATHY,S.SATAPATHY, B.N.PARIDA,S.SATAPATHY, B.N.PARIDA, S.SATAPATHY, B.N.PARIDA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF ODISHA      2)  DIRECTOR HIGHER SECONDARY EDUCATION ODISHA,BHUBANESWAR3)  DISTRICT EDUCATION OFFICER,BOLANGIR"
+    }
+  ],
+  "acts": {
+    "act_title": "CONSTITUTION OF INDIA, 1950",
+    "section": "226,227,"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "22-01-2026",
+      "purpose_of_hearing": "FRESH ADMISSION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Weekly Daily",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FRESH ADMISSION - ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FRESH ADMISSION"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/1420/2026",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "order_date": "22-01-2026"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WP(C)/1420/2026",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "13-01-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "ODHC010959392025"
+}

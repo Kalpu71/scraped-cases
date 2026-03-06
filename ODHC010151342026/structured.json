@@ -1,0 +1,109 @@
+{
+  "cnr": "ODHC010151342026",
+  "filing": {
+    "filing_date": "25-02-2026",
+    "filing_number": "WP(C)/8753/2026"
+  },
+  "registration": {
+    "registration_date": "26-02-2026",
+    "registration_number": "WP(C)/6587/2026"
+  },
+  "status": {
+    "stage": "",
+    "coram": "MR. JUSTICE B. P. ROUTRAY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ORISSA",
+    "district": "Jajapur",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "PRATAP KUMAR DHIR",
+      "advocates": [
+        "DHIRENDRA KUMAR MOHAPATRA",
+        "M.K.PANI"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "COLLECTOR, JAJPUR",
+      "advocates": []
+    },
+    {
+      "name": "RTO-CUM-TAXING OFFICER, CHANDIKHOLE",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "CONSTITUTION OF INDIA, 1950",
+      "article": "",
+      "section": "226,227"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Weekly Daily",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "FRESH ADMISSION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/6587/2026",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "26-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": "",
+    "sub_category": "",
+    "sub_sub_category": ""
+  },
+  "subordinate_court": {
+    "name": "",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

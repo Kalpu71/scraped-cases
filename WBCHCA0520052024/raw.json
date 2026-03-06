@@ -1,0 +1,540 @@
+{
+  "case_details": {
+    "filing_number": "CRM (SB) /133/2024",
+    "filing_date": "08-10-2024",
+    "registration_number": "CRM (SB) /143/2024",
+    "registration_date": "22-10-2024",
+    "cnr_number": "WBCHCA-052005-2024"
+  },
+  "case_status": {
+    "first_hearing_date": "06th November 2024",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISPOSED",
+    "coram": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINAL SECTION",
+    "state": "West Bengal",
+    "district": "24 PARAGANAS SOUTH"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) MARFAT SEKH @ MARFAT SK. AND ANR    SOURAV PAL 2)  NUR NEHAR SEKH @ NUR NEHAR GAZI"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) THE STATE OF WEST BENGAL AND ORS      2)  NUR HOSSAIN SK3)  JOSIM SK @ JASIM SEKH @ JOSHIM SK4)  KAMALUDDIN SEKH @ KAMALUDDIN SK5)  AMINUDDIN SEKH @ AMINUDDIN SK"
+    }
+  ],
+  "acts": {
+    "act_title": "THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023",
+    "section": "480(5)"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Monthly List",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-03-2026",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Monthly List",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-12-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-11-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Monthly List",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-11-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON&#039;BLE JUSTICE CHAITALI CHATTERJEE (DAS)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "31-10-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON&#039;BLE JUSTICE CHAITALI CHATTERJEE (DAS)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "29-10-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON&#039;BLE JUSTICE CHAITALI CHATTERJEE (DAS)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-10-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON&#039;BLE JUSTICE CHAITALI CHATTERJEE (DAS)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-10-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON&#039;BLE JUSTICE CHAITALI CHATTERJEE (DAS)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "24-10-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "18-09-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-08-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-08-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "14-08-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "24-07-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-07-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "26-06-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-06-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-06-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "22-05-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-05-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-05-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-04-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-03-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-02-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "14-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "13-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-01-2025",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "13-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "04-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Monthly List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-12-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "29-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "26-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "22-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "18-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "14-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "13-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-11-2024",
+      "purpose_of_hearing": "CANCELLATION OF BAIL"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRM (SB)/143/2024",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "order_date": "17-01-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CRM (SB)/143/2024",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "order_date": "12-02-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CRM (SB)/143/2024",
+      "judge": "HON'BLE JUSTICE SUVRA GHOSH",
+      "order_date": "20-03-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CRM (SB)/143/2024",
+      "judge": "HON'BLE JUSTICE TIRTHANKAR GHOSH",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "22-10-2024",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "WBCHCA0520052024"
+}

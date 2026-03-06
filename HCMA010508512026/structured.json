@@ -1,0 +1,129 @@
+{
+  "cnr": "HCMA010508512026",
+  "filing": {
+    "filing_date": "27-02-2026",
+    "filing_number": "CRL OP /13187/2026"
+  },
+  "registration": {
+    "registration_date": "03-03-2026",
+    "registration_number": "CRL OP /5688/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "C.KUMARAPPAN",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINALSECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "TAMIL NADU",
+    "district": "Tiruvannamalai",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "RAJIV GANDHI",
+      "advocates": [
+        "K.T.S.Sivakumar",
+        "S.Lakshmipathy"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "The State Rep. by Sub- Inspector of Police",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "191(2)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "191(3)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "296(b)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "126(2)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "115(2)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "118(1)"
+    },
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "103(1)"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Motion List",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "IPC 302/BNS 103 (I), 103 (II) (BAIL)",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRL OP/5688/2026",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "03-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": "",
+    "sub_category": "",
+    "sub_sub_category": ""
+  },
+  "subordinate_court": {
+    "name": "",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

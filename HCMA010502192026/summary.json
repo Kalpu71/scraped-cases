@@ -1,0 +1,36 @@
+{
+  "cnr": "HCMA010502192026",
+  "summary": "This case, filed on February 26, 2026, and registered on March 2, 2026, involved Rohan @ Justin, who was accused of offenses under the Indian Penal Code, 1860. Specifically, he was charged under Section 379, which deals with theft (dishonestly taking someone's property without their permission), and Section 34, which applies when multiple people commit a criminal act together with a shared intention.\n\nThe matter was heard by the High Court of Judicature at Madras, located in Tamil Nadu, before Honourable Mr. Justice C.KUMARAPPAN.\n\nOn March 5, 2026, the High Court issued an order granting bail to Rohan @ Justin. The court noted that his previous absence from court was because he was already in judicial custody for another case related to the NDPS Act (Narcotic Drugs and Psychotropic Substances Act).\n\nAs part of his bail conditions, Rohan @ Justin was required to sign a bond for Rs. 25,000 and provide two guarantors (sureties). He was also ordered to report twice daily to the Judicial Magistrate No.III, Coimbatore, among other specified conditions.\n\nFollowing this decision, the case has been concluded and is now marked as disposed.",
+  "order_summary": [
+    {
+      "order_date": "05-03-2026",
+      "summary": "The High Court granted bail to the petitioner, Rohan @ Justin, who was arrested for offenses under Sections 379 and 34 of the IPC. The court noted that his previous absence from court was due to being held in judicial custody for another case under the NDPS Act. He is released on bail upon executing a bond for Rs. 25,000 with two sureties and is required to report twice daily to the Judicial Magistrate No.III, Coimbatore, among other conditions.",
+      "order_number": "CRL OP No. 5534 of 2026",
+      "judges": [
+        "MR.JUSTICE C.KUMARAPPAN"
+      ],
+      "petitioners": [
+        "Rohan @ Justin S/o Rajinikanth"
+      ],
+      "respondents": [
+        "The State Rep By: The Inspector of Police Singanallur Police Station, Coimbatore District"
+      ],
+      "court_name": "THE HIGH COURT OF JUDICATURE AT MADRAS",
+      "court_type": "High Court",
+      "court_location": "Madras",
+      "precedents": [
+        {
+          "case_number": "(2005)13 SCC 283",
+          "court_name": "Supreme Court",
+          "purpose": "To illustrate the Magistrate/Trial Court's entitlement to pass appropriate orders against the petitioner for breach of bail conditions"
+        }
+      ],
+      "petitioners_advocate": [
+        "Mr. C.D.Sugumar"
+      ],
+      "respondents_advocate": [
+        "Mr. S. Vinoth Kumar, Government Advocate (Criminal side)"
+      ]
+    }
+  ]
+}

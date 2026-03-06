@@ -1,0 +1,207 @@
+{
+  "cnr": "APHC010460892016",
+  "filing": {
+    "filing_date": "18-04-2016",
+    "filing_number": "WP/68058/2016"
+  },
+  "registration": {
+    "registration_date": "18-04-2016",
+    "registration_number": "WP/12923/2016"
+  },
+  "status": {
+    "stage": "Final Hearing",
+    "coram": "TARLADA RAJASEKHAR RAO",
+    "bench_type": "Single Bench",
+    "judicial_branch": "WRIT Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ANDHRAPRADESH",
+    "district": "CHITTOOR",
+    "decision_date": "02-12-5000",
+    "first_hearing_date": "28-04-2017",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "M. SEENAPPA, CHITTOOR DIST",
+      "advocates": [
+        "M.G. RAMAMURTHY REDDY"
+      ]
+    },
+    {
+      "name": "S.Ameerjan",
+      "advocates": []
+    },
+    {
+      "name": "C.M.Sreedhar",
+      "advocates": []
+    },
+    {
+      "name": "P.N. Madhava Chetty",
+      "advocates": []
+    },
+    {
+      "name": "Shamunnisa",
+      "advocates": []
+    }
+  ],
+  "respondents": [
+    {
+      "name": "PRL SECY, ANIMAL HUSBANDRY DAIRY DEV. AND FISHERIES DEPT., HYD",
+      "advocates": [
+        "GP FOR ANIMAL HUSBANDARY",
+        "K RAJESHWAR RAO"
+      ]
+    },
+    {
+      "name": "The Managing Director, A.P.D.D.C.F. Ltd.",
+      "advocates": [
+        "T VISHNU TEJA"
+      ]
+    },
+    {
+      "name": "The Chittoor District Co-op. Milk Producers Union Ltd.",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "",
+      "article": "",
+      "section": "HC SECTION"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "Disposed",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "Disposed",
+      "business_date": "23-12-2022",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "Revoked",
+      "business_date": "23-12-2022",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "DAILY LIST",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "FOR ADMISSION",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-11-2024"
+    },
+    {
+      "cause_list": "DAILY LIST",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "FOR ADMISSION",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-11-2024"
+    },
+    {
+      "cause_list": "DAILY LIST",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "purpose": "FOR ADMISSION",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-12-2024"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "WP/12923/2016",
+      "judge": "K SURESH REDDY",
+      "order_date": "24-12-2021"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WP/12923/2016",
+      "judge": "K SURESH REDDY",
+      "order_date": "29-12-2021"
+    },
+    {
+      "order_number": "3",
+      "order_on": "WP/12923/2016",
+      "judge": "V.SUJATHA",
+      "order_date": "23-09-2022"
+    },
+    {
+      "order_number": "4",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "09-11-2022"
+    },
+    {
+      "order_number": "5",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "23-12-2022"
+    },
+    {
+      "order_number": "6",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "19-11-2024"
+    },
+    {
+      "order_number": "7",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "03-12-2024"
+    },
+    {
+      "order_number": "8",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "12-12-2024"
+    },
+    {
+      "order_number": "9",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "23-12-2024"
+    },
+    {
+      "order_number": "10",
+      "order_on": "IA/2/2024",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "24-12-2024"
+    },
+    {
+      "order_number": "11",
+      "order_on": "WP/12923/2016",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "24-12-2024"
+    },
+    {
+      "order_number": "12",
+      "order_on": "IA/1/2024",
+      "judge": "TARLADA RAJASEKHAR RAO",
+      "order_date": "24-12-2024"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "1",
+      "received_date": "09-08-2016",
+      "filed_by": "M. SEENAPPA, CHITTOOR DIST & 3 OTHERS",
+      "advocate": "M.G. RAMAMURTHY REDDY",
+      "type": "Memo Proof of Service"
+    }
+  ],
+  "objections": [],
+  "category": {
+    "category": "Not Categorized",
+    "sub_category": "",
+    "sub_sub_category": ""
+  }
+}

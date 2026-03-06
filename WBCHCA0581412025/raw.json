@@ -1,0 +1,154 @@
+{
+  "case_details": {
+    "filing_number": "CRM (A) /4343/2025",
+    "filing_date": "12-12-2025",
+    "registration_number": "CRM (A) /4301/2025",
+    "registration_date": "16-12-2025",
+    "cnr_number": "WBCHCA-058141-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "19th December 2025",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--ALLOWED",
+    "coram": "HON'BLE JUSTICE JAY SENGUPTA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINAL SECTION",
+    "state": "West Bengal",
+    "district": "JHARGRAM"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) CHANDAN BADHUK    NONIGOPAL CHAKRABORTY"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF WEST BENGAL"
+    }
+  ],
+  "acts": {
+    "act_title": "THE BHARATIYA NYAYA SANHITA,2023",
+    "section": "318(4)"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-12-2025",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-02-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-02-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-02-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-02-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-01-2026",
+      "purpose_of_hearing": "APPLICATION FOR ANTICIPATORY BAIL"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "16-01-2026"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "03-02-2026"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "11-02-2026"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "16-02-2026"
+    },
+    {
+      "order_number": "5",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "16-12-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "WBCHCA0581412025"
+}

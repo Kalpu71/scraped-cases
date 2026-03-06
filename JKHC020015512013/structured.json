@@ -1,0 +1,465 @@
+{
+  "cnr": "JKHC020015512013",
+  "filing": {
+    "filing_date": "27-11-2013",
+    "filing_number": "MA /20104/2013"
+  },
+  "registration": {
+    "registration_date": "27-11-2013",
+    "registration_number": "MA /489/2013"
+  },
+  "status": {
+    "stage": "",
+    "coram": "HON'BLE MR. JUSTICE WASIM SADIQ NARGAL",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CIVIL CASES (C)",
+    "case_status": "CASE DISPOSED",
+    "state": "",
+    "district": "",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "02-04-2014",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "UOI.TH.OFFICER COMMANDING,52 R.C.C.",
+      "advocates": [
+        "R P JAMWAL",
+        "N A CHOUDHARY"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "ZAMINDARS OF VILLAGES,LADHWAL AND ORS.",
+      "advocates": []
+    }
+  ],
+  "acts": [],
+  "hearings": [
+    {
+      "cause_list": "Regular",
+      "judge": "LOK ADALAT",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-11-2017"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE SANJEEV KUMAR",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "23-10-2018"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAJESH BINDAL",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-02-2019"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MRS. JUSTICE SINDHU SHARMA",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "31-07-2019"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAJESH BINDAL",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-09-2019"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAJESH BINDAL",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-11-2019"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MRS. JUSTICE SINDHU SHARMA",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "24-12-2019"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE SANJEEV KUMAR",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "13-03-2020"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MRS. JUSTICE SINDHU SHARMA",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-05-2020"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MR. JUSTICE SANJEEV KUMAR",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-08-2020"
+    },
+    {
+      "cause_list": "After Notice",
+      "judge": "HON'BLE MR. JUSTICE SANJEEV KUMAR",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-10-2020"
+    },
+    {
+      "cause_list": "After Notice",
+      "judge": "HON'BLE MR. JUSTICE TASHI RABSTAN",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "24-12-2020"
+    },
+    {
+      "cause_list": "After Notice",
+      "judge": "HON'BLE MR. JUSTICE TASHI RABSTAN",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-03-2021"
+    },
+    {
+      "cause_list": "After Notice",
+      "judge": "HON'BLE MR. JUSTICE JAVED IQBAL WANI",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-04-2021"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-08-2021"
+    },
+    {
+      "cause_list": "Supplementary-2",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "purpose": "FOR ORDERS After Notice",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "23-08-2021"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE JAVED IQBAL WANI",
+      "purpose": "Revoked",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "23-02-2022"
+    },
+    {
+      "cause_list": "Supplementary-1",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-04-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "HON'BLE MRS. JUSTICE SINDHU SHARMA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-05-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SINDHU SHARMA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-06-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SINDHU SHARMA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-06-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SINDHU SHARMA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-07-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "PUNEET GUPTA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "18-08-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "PUNEET GUPTA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-10-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "PUNEET GUPTA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-10-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "RAHUL BHARTI",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-11-2022"
+    },
+    {
+      "cause_list": "Supplementary-1",
+      "judge": "SANJAY DHAR",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-12-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "RAHUL BHARTI",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "22-12-2022"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "WASIM SADIQ NARGAL",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-02-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SANJAY DHAR",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-03-2023"
+    },
+    {
+      "cause_list": "Supplementary-2",
+      "judge": "PUNEET GUPTA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "18-05-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SINDHU SHARMA",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-08-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "RAJNESH OSWAL",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-09-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SANJAY DHAR",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-10-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SANJAY DHAR",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-11-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "VINOD CHATTERJI KOUL",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "26-12-2023"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "MOKSHA KHAJURIA KAZMI",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "13-02-2024"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "RAJNESH OSWAL",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-02-2024"
+    },
+    {
+      "cause_list": "Regular",
+      "judge": "SANJEEV KUMAR",
+      "purpose": "FOR FINAL HEARING",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2024"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE JAVED IQBAL WANI",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE JAVED IQBAL WANI",
+      "order_date": "08-03-2021"
+    },
+    {
+      "order_number": "2",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "02-08-2021"
+    },
+    {
+      "order_number": "3",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "08-02-2022"
+    },
+    {
+      "order_number": "4",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "23-02-2022"
+    },
+    {
+      "order_number": "5",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "order_date": "27-06-2022"
+    },
+    {
+      "order_number": "6",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "27-10-2022"
+    },
+    {
+      "order_number": "7",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "03-08-2023"
+    },
+    {
+      "order_number": "8",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE VINOD CHATTERJI KOUL",
+      "order_date": "21-11-2023"
+    },
+    {
+      "order_number": "9",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MS. JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "26-12-2023"
+    },
+    {
+      "order_number": "10",
+      "order_on": "CM/884/2023",
+      "judge": "HON'BLE MS. JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "26-12-2023"
+    },
+    {
+      "order_number": "11",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "13-02-2024"
+    },
+    {
+      "order_number": "12",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE SANJEEV KUMAR",
+      "order_date": "18-04-2024"
+    },
+    {
+      "order_number": "13",
+      "order_on": "CM/2400/2024",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "06-05-2024"
+    },
+    {
+      "order_number": "14",
+      "order_on": "CM/2400/2024",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "13-05-2024"
+    },
+    {
+      "order_number": "15",
+      "order_on": "CM/2400/2024",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "13-05-2024"
+    },
+    {
+      "order_number": "16",
+      "order_on": "CM/2400/2024",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "31-05-2024"
+    },
+    {
+      "order_number": "17",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE MA CHOWDHARY",
+      "order_date": "28-11-2024"
+    },
+    {
+      "order_number": "18",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "order_date": "09-07-2024"
+    },
+    {
+      "order_number": "19",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MS. JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "13-11-2025"
+    },
+    {
+      "order_number": "20",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MS. JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "11-12-2025"
+    },
+    {
+      "order_number": "21",
+      "order_on": "MA/489/2013",
+      "judge": "HON'BLE MR. JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "12-02-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [],
+  "category": {
+    "category": "",
+    "sub_category": "",
+    "sub_sub_category": ""
+  },
+  "subordinate_court": {
+    "name": "",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

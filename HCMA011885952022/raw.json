@@ -1,0 +1,231 @@
+{
+  "case_details": {
+    "filing_number": "CRP /130419/2022",
+    "filing_date": "22-11-2022",
+    "registration_number": "CRP /23/2023",
+    "registration_date": "03-01-2023",
+    "cnr_number": "HCMA01-188595-2022"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--ALLOWED",
+    "coram": "Honourable Mr.Justice R.SAKTHIVEL",
+    "bench_type": "Single Bench",
+    "judicial_branch": "JUDICIALSECTION",
+    "state": "TAMIL NADU",
+    "district": "Viluppuram"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) Devaraj    Advocate- R.Karunagaran,G.PADMAPRIYA,G.PADMAPRIYA, R.SARITHA,M.REENA,R.VIJAYAKUMAR,C.EZHILARASI,G.PADMAPRIYA2)  Shankar"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) Natarajan   Advocate- N.KRISHNAMURTHY,D.IRUSAPPAN ,FOR Rr2,8,15 ,, RR1,6,7 tAPAL NOT YET RETURNED EITHER SERVED OR UNSERVED (THRO LCC M/S.GAJENDRAVARATHAN,ADV) , RR3,4,5,9,10 & 16 - TAPAL NOT  YET RETURNED EITHER SERVED OR UNSERVED, R11 TO R13 -  TAPAL NOT  YET RETURNED EITHER SERVED OR UNSERVED (THRO LCC - M/S.B.VIJAYAKUMAR),R10 -  INSUFFICIENT ADDRESS (REP BY POWER AGENT MARI),R14 - REFUSED,PVT NOTICE,---------,R1 - OUT OF STATION,RR2,5 TO 8,11 TO 15 - SERVED ON 18/01/2023,RR4 & 9 - REFUSED,RR3,10 & 16 - AOS NOT FILED 1123  2)  Mari Gounder3)  Thaayar4)  Murugan5)  Ganesan6)  Kumaravelu7)  Sakthivelu8)  Kumaresan9)  Vasantha10)  Thevanan11)  Roopa Lakshmi Narayanan12)  Sadhasivam13)  Chitra14)  Valli15)  Uma16)  Nirmala"
+    }
+  ],
+  "acts": {
+    "act_title": "U/S 227 OF THE CONSTITUTION OF INDIA",
+    "section": "1"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-01-2023",
+      "purpose_of_hearing": "FOR ADMISSION (CRP)"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Additional List - I",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "CRP - Cases"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-12-2025",
+      "purpose_of_hearing": "CRP - Cases"
+    },
+    {
+      "cause_list_type": "Additional List - I",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-11-2025",
+      "purpose_of_hearing": "CRP - Cases"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-11-2025",
+      "purpose_of_hearing": "CRP - Cases"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-02-2023",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "NOTICE OF MOTION - CRP CASES"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRP/23/2023",
+      "judge": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "order_date": "09-01-2023"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CRP/23/2023",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "order_date": "16-10-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CRP/23/2023",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "order_date": "12-11-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CRP/23/2023",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "order_date": "28-11-2025"
+    },
+    {
+      "order_number": "5",
+      "order_on": "CRP/23/2023",
+      "judge": "",
+      "order_date": "05-01-2025"
+    },
+    {
+      "order_number": "6",
+      "order_on": "CRP/23/2023",
+      "judge": "Honourable Mr.Justice R.SAKTHIVEL",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "Honourable Mr Justice S. M. SUBRAMANIAM",
+      "filed_by": "09-01-2023",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "2",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "Honourable Mr.Justice R.SAKTHIVEL",
+      "filed_by": "16-10-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "3",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "Honourable Mr.Justice R.SAKTHIVEL",
+      "filed_by": "12-11-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "4",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "Honourable Mr.Justice R.SAKTHIVEL",
+      "filed_by": "28-11-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "5",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "",
+      "filed_by": "05-01-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "6",
+      "document_no": "CRP/23/2023",
+      "date_of_receiving": "Honourable Mr.Justice R.SAKTHIVEL",
+      "filed_by": "05-03-2026",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "01-12-2022",
+      "objection": "1) Batta with authenticated copies of Grounds to filed with full address of Respondents  Other Objection : blank  mistakes in the   petition batta oe  more     authenticaated  copies of grounds to be  filed l    Cean  copy   required  for  page s  40  to 44  District  has been  wrongly  mentioned    AE- DPI",
+      "compliance_date": "10-12-2022",
+      "receipt_date": ""
+    },
+    {
+      "srno": "2",
+      "scrunity_date": "03-01-2023",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "HCMA011885952022"
+}

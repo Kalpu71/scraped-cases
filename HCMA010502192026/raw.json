@@ -1,0 +1,143 @@
+{
+  "case_details": {
+    "filing_number": "CRL OP /13024/2026",
+    "filing_date": "26-02-2026",
+    "registration_number": "CRL OP /5534/2026",
+    "registration_date": "02-03-2026",
+    "cnr_number": "HCMA01-050219-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Uncontested--GRANTED",
+    "coram": "Honourable  Mr.Justice C.KUMARAPPAN",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINALSECTION",
+    "state": "TAMIL NADU",
+    "district": "Coimbatore"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) Rohan @ Justin    Advocate- C.D.Sugumar,R.DHILIP,R.DHILIP, K.VIJAY,S.SIDDHARTH,R.DHILIP"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) The State Rep By The Inspector of Police"
+    }
+  ],
+  "acts": {
+    "act_title": "Indian Penal Code, 1860",
+    "section": "379, 34"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "04-03-2026",
+      "purpose_of_hearing": "OTHER IPC/BNS (BAIL)"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "OTHER IPC/BNS (BAIL)"
+    },
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "OTHER IPC/BNS (BAIL)"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRL OP/5534/2026",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "1",
+      "document_no": "1",
+      "date_of_receiving": "26-02-2026",
+      "filed_by": "Rohan @ Justin",
+      "advocate": "",
+      "document_filed": "DOCKET"
+    },
+    {
+      "srno": "2",
+      "document_no": "2",
+      "date_of_receiving": "26-02-2026",
+      "filed_by": "Rohan @ Justin",
+      "advocate": "",
+      "document_filed": "Coding Sheet"
+    },
+    {
+      "srno": "3",
+      "document_no": "3",
+      "date_of_receiving": "26-02-2026",
+      "filed_by": "Rohan @ Justin",
+      "advocate": "",
+      "document_filed": "Petition"
+    },
+    {
+      "srno": "4",
+      "document_no": "4",
+      "date_of_receiving": "26-02-2026",
+      "filed_by": "Rohan @ Justin",
+      "advocate": "",
+      "document_filed": "Impugned Orders"
+    },
+    {
+      "srno": "5",
+      "document_no": "5",
+      "date_of_receiving": "26-02-2026",
+      "filed_by": "Rohan @ Justin",
+      "advocate": "",
+      "document_filed": "Memo of Appearance"
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "27-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "HCMA010502192026"
+}

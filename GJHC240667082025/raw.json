@@ -1,0 +1,148 @@
+{
+  "case_details": {
+    "filing_number": "MCA /29153/2025",
+    "filing_date": "11-09-2025",
+    "registration_number": "MCA /3086/2025",
+    "registration_date": "23-12-2025",
+    "cnr_number": "GJHC24-066708-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--27-WITHDRAWN  @ ADM.STAGE",
+    "coram": "HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+    "bench_type": "SINGLE",
+    "judicial_branch": "JUDICIAL",
+    "state": "GUJARAT",
+    "district": "VADODARA",
+    "before_me__part_heard": "234"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) BHAVESH PRAVINCHANDRA RAJYAGURU    Advocate- MR SHIVAM R PANDEY(12222),MR VEDANT AVADHOOT SUMANT(13736),MR VEDANT AVADHOOT SUMANT(13736), ,MR VEDANT AVADHOOT SUMANT(13736)"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) BHUMIBEN BHAVESH RAJYAGURU D/O KANTIBHAI PATEL    Advocate - MR. HARDEEP L MAHIDA(7112),    ,MS DIMPLE PATEL(8995)"
+    }
+  ],
+  "acts": {
+    "act_title": "CIVIL PROCEDURE CODE, 1908",
+    "section": "00"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "136-FOR REMOVAL OF OFFICE OBJECTIONS"
+    },
+    {
+      "cause_list_type": "OFFICE OBJECTIONS BOARD",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-09-2025",
+      "purpose_of_hearing": "3600-FRESH MATTERS"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "MCA/29153/2025",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "order_date": "19-09-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "MCA/29153/2025",
+      "judge": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "order_date": "20-11-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "MCA/3086/2025",
+      "judge": "HONOURABLE MR. JUSTICE N.V.ANJARIA,HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "MCA/29153/2025",
+      "date_of_receiving": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "filed_by": "19-09-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "2",
+      "document_no": "MCA/29153/2025",
+      "date_of_receiving": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "filed_by": "20-11-2025",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "3",
+      "document_no": "MCA/3086/2025",
+      "date_of_receiving": "HONOURABLE MR. JUSTICE N.V.ANJARIA,HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+      "filed_by": "05-03-2026",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "15-09-2025",
+      "objection": "1) 11. WHETHER THE PROVISION OF LAW UNDER WHICH THE MATTER IS FILED (sca clarify in index)",
+      "compliance_date": "15-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "srno": "2",
+      "scrunity_date": "27-11-2025",
+      "objection": "1) 11. WHETHER THE PROVISION OF LAW UNDER WHICH THE MATTER IS FILED (prayer clarify)",
+      "compliance_date": "15-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "srno": "3",
+      "scrunity_date": "22-12-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "GJHC240667082025"
+}

@@ -1,0 +1,37 @@
+{
+  "cnr": "HCMA010502902026",
+  "summary": "This case concerns a request for temporary release from jail (bail) filed by an individual named Inbakumar. The matter was heard by the High Court of Judicature at Madras, located in Tamil Nadu.\n\nInbakumar was seeking bail under Section 309(6) of the Bharatiya Nyay Sanhita. This section outlines the conditions and procedures for granting temporary release in criminal matters. He had been arrested for allegedly snatching a gold chain.\n\nThe case was filed on February 26, 2026, and officially registered on March 2, 2026. Honourable Mr. Justice C.KUMARAPPAN presided over the hearing. On March 5, 2026, the High Court issued an order granting bail to Inbakumar. The court took into account that he had been held in custody for over 73 days and did not have any previous criminal record.\n\nThe bail was granted under strict conditions. Inbakumar was required to submit a bond, provide two guarantors (sureties), and report daily to the Tallakulam police station. The court also referred to a previous ruling stating that if bail conditions are not followed, appropriate action can be taken against the person.\n\nThe case was decided on March 5, 2026, and is now officially closed.",
+  "order_summary": [
+    {
+      "order_date": "05-03-2026",
+      "summary": "The High Court of Judicature at Madras granted bail to the petitioner, Inbakumar, who was arrested for snatching a gold chain. The court noted that he had been in custody for over 73 days and had no prior criminal record. Bail was granted subject to strict conditions, including furnishing a bond, providing sureties, and reporting daily to the Tallakulam police station.",
+      "order_number": "CRL OP No. 5663 of 2026",
+      "judges": [
+        "C.KUMARAPPAN"
+      ],
+      "petitioners": [
+        "Inbakumar"
+      ],
+      "respondents": [
+        "State",
+        "The Inspector of Police, Pallikonda Police Station"
+      ],
+      "court_name": "The High Court of Judicature at Madras",
+      "court_type": "High Court",
+      "court_location": "Madras",
+      "precedents": [
+        {
+          "case_number": "(2005)13 SCC 283",
+          "court_name": "Supreme Court",
+          "purpose": "Laid down that the Magistrate/Trial Court is entitled to take appropriate action against the petitioner if bail conditions are breached."
+        }
+      ],
+      "petitioners_advocate": [
+        "Mr.T.Muruganantham"
+      ],
+      "respondents_advocate": [
+        "Mr.S.Vinoth Kumar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "cnr": "HCBM030307122024",
+  "summary": "This case involves an application filed by Tushar Sudamrao Selukar and others against The State of Maharashtra and Rajshri Tushar Selukar. The petitioners approached the High Court of Judicature of Bombay, Aurangabad Bench, seeking to cancel a criminal case against them. This application was filed under Section 482 of the Criminal Procedure Code, which gives the High Court powers to prevent misuse of court processes or to ensure that justice is served.\n\nThe criminal case in question involved allegations of dowry and cruelty. While it was initially filed in Aurangabad, the investigation was later transferred to Lohgaon Police Station in Pune, and the case is currently pending before a Judicial Magistrate in Pune.\n\nOn December 4, 2024, the Aurangabad Bench of the High Court, consisting of Hon'ble Smt. Justice Vibha Kankanwadi and Hon'ble Shri Justice Rohit W. Joshi, heard the application. The court determined that since the main criminal case is now being handled by a court in Pune, it falls outside the jurisdiction of the Aurangabad Bench.\n\nTherefore, the court decided to transfer this application to the Principal Bench of the High Court in Mumbai for further proceedings. The Aurangabad Bench has now disposed of this application by transferring it and has removed it from its list of cases.",
+  "order_summary": [
+    {
+      "order_date": "04-12-2024",
+      "summary": "The court received an application asking to quash a criminal case related to dowry and cruelty, which was originally filed in Aurangabad but later transferred for investigation to Lohgaon Police Station, Pune. Since the criminal case is now pending before a Judicial Magistrate in Pune, which is outside the current court's jurisdiction, the court decided to transfer this application to the Principal Bench of the High Court in Mumbai. The court also directed its Registrar to make the necessary arrangements and removed the case from its current board.",
+      "order_number": "905 CRIMINAL APPLICATION NO. 3569 OF 2024",
+      "judges": [
+        "SMT. VIBHA KANKANWADI",
+        "R. W. JOSHI"
+      ],
+      "petitioners": [
+        "TUSHAR SUDAMRAO SELUKAR AND ANOTHER"
+      ],
+      "respondents": [
+        "THE STATE OF MAHARASHTRA AND ANOTHER"
+      ],
+      "court_name": "HIGH COURT OF JUDICATURE OF BOMBAY",
+      "court_type": "High Court",
+      "court_location": "AURANGABAD",
+      "precedents": [
+        {
+          "case_number": "Criminal Application No. 3551 of 2017",
+          "court_name": "High Court of Judicature of Bombay",
+          "purpose": "Transferred the First Information Report (FIR) for investigation to Lohgaon Police Station, Pune"
+        }
+      ],
+      "petitioners_advocate": [
+        "Mr. Parghane Madhukar M."
+      ],
+      "respondents_advocate": [
+        "Ms. R.P. Gaur"
+      ]
+    }
+  ]
+}

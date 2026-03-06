@@ -1,0 +1,36 @@
+{
+  "cnr": "HCMA010524532026",
+  "summary": "This case, filed by D.Gokul, was heard by the Honourable Mr.Justice C.KUMARAPPAN at The High Court of Judicature at Madras. The case concerned a request for bail, invoking Sections 439 and 483 of the Bharatiya Nagarik Suraksha Sanhita. Section 439 gives special powers to the High Court to grant bail, while Section 483 relates to the High Court's power to oversee lower courts.\n\nD.Gokul filed the case on March 2, 2026, and it was officially registered the next day. He submitted several documents, including his petition, details of prior orders he was challenging, and a copy of the police report (FIR). Any initial issues with the filing were resolved on March 3, 2026.\n\nThe court held its first and only hearing on March 5, 2026. During this hearing, the court granted bail to D.Gokul in connection with Crime No. 25/2026. The judge noted that further questioning of D.Gokul was not needed because the investigation was complete, and he had no prior criminal record.\n\nAs part of the bail conditions, D.Gokul was required to provide a bond of Rs. 25,000 with two guarantors. He was also ordered to report to the police daily for two weeks and must not interfere with the ongoing investigation or contact any witnesses.\n\nThe case has now been concluded, with the court issuing its order on March 5, 2026.",
+  "order_summary": [
+    {
+      "order_date": "05-03-2026",
+      "summary": "The court granted bail to D.Gokul, the petitioner, in Crime No. 25/2026. He was asked to post a bond of Rs. 25,000 with two sureties and adhere to specific conditions, such as reporting to the police daily for two weeks and not interfering with the investigation or witnesses. The court noted that further questioning was not required as the investigation was complete and there was no previous case against him.",
+      "order_number": "CRL OP No. 5690 of 2026",
+      "judges": [
+        "MR.JUSTICE C.KUMARAPPAN"
+      ],
+      "petitioners": [
+        "D.Gokul S/o.Dhanapal"
+      ],
+      "respondents": [
+        "The State Represented by: The Inspector of Police, Yercaud Police Station, Salem District."
+      ],
+      "court_name": "THE HIGH COURT OF JUDICATURE AT MADRAS",
+      "court_type": "High Court",
+      "court_location": "Madras",
+      "precedents": [
+        {
+          "case_number": "(2005)13 SCC 283",
+          "court_name": "Supreme Court",
+          "purpose": "Guidance on appropriate action by Magistrate/Trial Court if bail conditions are breached."
+        }
+      ],
+      "petitioners_advocate": [
+        "P.Tamilavel"
+      ],
+      "respondents_advocate": [
+        "Mr. S. Vinoth Kumar"
+      ]
+    }
+  ]
+}

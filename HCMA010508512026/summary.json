@@ -1,0 +1,36 @@
+{
+  "cnr": "HCMA010508512026",
+  "summary": "This case, registered as CRL OP /5688/2026, was heard by the High Court of Judicature at Madras, Tamil Nadu, by Justice C.KUMARAPPAN. It involved a petition for bail filed by Mr. Rajiv Gandhi, who was arrested for various offenses under sections of the Bharatiya Nyay Sanhita (BNS), a new criminal law. These sections, including 191(2), 191(3), 296(b), 126(2), 115(2), 118(1), and 103(1), relate to different criminal activities. The charges were brought by the Sub-Inspector of Police, Tiruvannamalai East Police Station, Tiruvannamalai District.\n\nThe petition was filed on February 27, 2026, and officially registered on March 3, 2026. Any initial paperwork issues were resolved on the same day. The court held a hearing on March 5, 2026, specifically to consider bail for offenses, including those related to BNS 103(I) (which deals with serious crimes like murder). On the same day, the court decided to grant bail to Mr. Rajiv Gandhi.\n\nMr. Gandhi was ordered to be released after providing a bond for Rs. 25,000 with two guarantors (sureties). He must also report daily to the Tiruvannamalai East Police for three weeks and then as needed for questioning. The court instructed him not to interfere with evidence or try to escape. It also warned that if he tries to escape, a new police complaint could be filed against him.\n\nThe case was officially closed as 'disposed' on March 5, 2026.",
+  "order_summary": [
+    {
+      "order_date": "05-03-2026",
+      "summary": "The court granted bail to the petitioner, Rajiv Gandhi, who was arrested for various offenses under B.N.S.S. The petitioner was ordered to be released on bail after executing a bond for Rs. 25,000 with two sureties and agreeing to report daily to the respondent police for three weeks, and subsequently as required for interrogation. The court also set conditions that the petitioner should not tamper with evidence or abscond, and warned that a fresh FIR could be registered if they abscond.",
+      "order_number": "CRL OP No. 5688 of 2026",
+      "judges": [
+        "C.KUMARAPPAN"
+      ],
+      "petitioners": [
+        "Rajiv Gandhi S/o.Subramani"
+      ],
+      "respondents": [
+        "The State Rep. By: The Sub- Inspector of Police, Tiruvannamalai East Police Station, Tiruvannamalai District."
+      ],
+      "court_name": "The High Court of Judicature at Madras",
+      "court_type": "High Court",
+      "court_location": "Madras",
+      "precedents": [
+        {
+          "case_number": "(2005)13 SCC 283",
+          "court_name": "Hon'ble Supreme Court",
+          "purpose": "To lay down that the Magistrate/Trial Court is entitled to pass appropriate orders against the petitioner in accordance with law if bail conditions are breached."
+        }
+      ],
+      "petitioners_advocate": [
+        "K.T.S.Sivakumar"
+      ],
+      "respondents_advocate": [
+        "Mr. S. Vinoth Kumar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "cnr": "GJHC240651892025",
+  "filing": {
+    "filing_date": "06-09-2025",
+    "filing_number": "SCA /28518/2025"
+  },
+  "registration": {
+    "registration_date": "01-11-2025",
+    "registration_number": "SCA /14863/2025"
+  },
+  "status": {
+    "stage": "ADM.STAGE",
+    "coram": "HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+    "bench_type": "SINGLE",
+    "judicial_branch": "JUDICIAL",
+    "case_status": "CASE DISPOSED",
+    "state": "GUJARAT",
+    "district": "ANAND",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocates": [
+        "GOVERNMENT PLEADER"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "CONTROLLING AUTHORITY, ANAND UNDER PAYMENT OF GRATUITY ACT, 1972",
+      "advocates": [
+        "NOTICE SERVED"
+      ]
+    },
+    {
+      "name": "NATUBHAI AMBALAL PADHIYAAR",
+      "advocates": [
+        "NOTICE SERVED"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "act": "CONSTITUTION OF INDIA",
+      "article": "",
+      "section": "226"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "OFFICE OBJECTIONS BOARD",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "purpose": "3600-FRESH MATTERS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-09-2025"
+    },
+    {
+      "cause_list": "DAILY",
+      "judge": "HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "purpose": "136-FOR REMOVAL OF OFFICE OBJECTIONS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "SCA/28518/2025",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "order_date": "12-09-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "SCA/28518/2025",
+      "judge": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "order_date": "06-10-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "SCA/14863/2025",
+      "judge": "HONOURABLE THE CHIEF JUSTICE MS. JUSTICE SONIA GOKANI,HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+      "order_date": "07-11-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "SCA/14863/2025",
+      "judge": "HONOURABLE THE CHIEF JUSTICE MS. JUSTICE SONIA GOKANI,HONOURABLE MR. JUSTICE HEMANT M. PRACHCHHAK",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "1",
+      "received_date": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER",
+      "type": "MEMO"
+    },
+    {
+      "sr_no": "2",
+      "document_number": "2",
+      "received_date": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER",
+      "type": "APPEARANCE NOTE"
+    },
+    {
+      "sr_no": "3",
+      "document_number": "3",
+      "received_date": "01-11-2025",
+      "filed_by": "STATE OF GUJARAT THROUGH EXECUTIVE ENGINEER",
+      "advocate": "GOVERNMENT PLEADER",
+      "type": "CERTIFIED COPY"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "08-09-2025",
+      "objection": "1) 23. WHETHER COPIES ARE TRUE COPIES SO SIGNED BY ADVOCATE ? (STAIN ON CORNER OF EVENTS PAGES)",
+      "compliance_date": "08-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "2",
+      "scrutiny_date": "28-10-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

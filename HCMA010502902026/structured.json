@@ -1,0 +1,97 @@
+{
+  "cnr": "HCMA010502902026",
+  "filing": {
+    "filing_date": "26-02-2026",
+    "filing_number": "CRL OP /13037/2026"
+  },
+  "registration": {
+    "registration_date": "02-03-2026",
+    "registration_number": "CRL OP /5663/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "Honourable Mr.Justice C.KUMARAPPAN",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINALSECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "TAMIL NADU",
+    "district": "Vellore",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "Inbakumar",
+      "advocates": [
+        "T.Muruganantham",
+        "M.Rajkumar",
+        "M.Praveen",
+        "V.Vivek"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "State rep by the Inspector of Police",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Bharatiya Nyay Sanhita",
+      "article": "",
+      "section": "309(6)"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Motion List",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "OTHER IPC/BNS (BAIL)",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "CRL OP/5663/2026",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "CRL OP/5663/2026",
+      "received_date": "05-03-2026",
+      "filed_by": "Court",
+      "advocate": "N/A",
+      "type": "Order"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "02-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "2",
+      "scrutiny_date": "02-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

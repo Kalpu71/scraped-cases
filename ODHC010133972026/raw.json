@@ -1,0 +1,88 @@
+{
+  "case_details": {
+    "filing_number": "WP(C) /7690/2026",
+    "filing_date": "19-02-2026",
+    "registration_number": "WP(C) /6407/2026",
+    "registration_date": "25-02-2026",
+    "cnr_number": "ODHC01-013397-2026",
+    "e_filno": "AOR20220001736C202600029",
+    "e_filing_date": "19-02-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--Disposed Off",
+    "coram": "MR. JUSTICE B. P. ROUTRAY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "state": "ORISSA",
+    "district": "Jagatsinghapur"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) BIKRAM KISHORE DASH    Advocate- BIJAY KUMAR BEHERA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF ODISHA      2)  STATE OF ODISHA3)  DEPUTY DIRECTOR OF MINES, CUTTACK4)  MINING OFFICER DY. DIRECTOR OF MINES, , JAGATPUR5)  DIVISIONAL FOREST OFFICER, ATHAGARH FOREST DIVISION, CUTTACK"
+    }
+  ],
+  "acts": {
+    "act_title": "CONSTITUTION OF INDIA, 1950",
+    "section": "226AND227"
+  },
+  "hearings": {
+    "cause_list_type": "",
+    "judge": "MR. JUSTICE B. P. ROUTRAY",
+    "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+    "hearing_date": "",
+    "purpose_of_hearing": "Disposed"
+  },
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/6407/2026",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": {
+    "srno": "181",
+    "document_no": "181",
+    "date_of_receiving": "19-02-2026",
+    "filed_by": "BIKRAM KISHORE DASH",
+    "advocate": "Bijay Kumar Behera",
+    "document_filed": ""
+  },
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "25-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "ODHC010133972026"
+}

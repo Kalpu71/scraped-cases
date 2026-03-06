@@ -1,0 +1,232 @@
+{
+  "case_details": {
+    "filing_number": "CRLMC /3504/2013",
+    "filing_date": "04-12-2013",
+    "registration_number": "CRLMC /3504/2013",
+    "registration_date": "04-12-2013",
+    "cnr_number": "ODHC01-006584-2013"
+  },
+  "case_status": {
+    "first_hearing_date": "16th December 2013",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Dismissed For Default/Non-Prosecution",
+    "coram": "MISS JUSTICE SAVITRI RATHO",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Criminal Section"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) TAPAN KU.PRADHAN    M/S.SAMARENDRA MOHANTY SATYA RANJAN PATI, D.PATI, S.S.S.SWAIN, L.BEHURA, M/S.SURYA KANTA DWIBEDI S.S.DASH,P.C.MOHARANA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE   Advocate- D.MISHRA,P.K.PANDA,N.A.KHAN 1123"
+    }
+  ],
+  "acts": [],
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE S.C.PARIJA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-12-2013",
+      "purpose_of_hearing": "FRESH ADMISSION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "FOR ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "26-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "Supplementary-Daily",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "18-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "Weekly Daily",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-10-2024",
+      "purpose_of_hearing": "Revoked"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-12-2018",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-12-2018",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-12-2018",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE K.R.MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-09-2016",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE K.R.MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-09-2016",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE K.R.MOHAPATRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-09-2016",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "Weekly",
+      "judge": "MR. JUSTICE S.C.PARIJA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-09-2016",
+      "purpose_of_hearing": "FOR ADMISSION"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRLMC/3504/2013",
+      "judge": "MR. JUSTICE S.PUJAHARI",
+      "order_date": "24-06-2022"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CRLMC/3504/2013",
+      "judge": "MR. JUSTICE MURAHARI SRI RAMAN",
+      "order_date": "30-09-2024"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CRLMC/3504/2013",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "order_date": "03-02-2026"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CRLMC/3504/2013",
+      "judge": "MISS JUSTICE SAVITRI RATHO",
+      "order_date": "19-02-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "CRLMC/3504/2013",
+      "date_of_receiving": "MR. JUSTICE S.PUJAHARI",
+      "filed_by": "24-06-2022",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "2",
+      "document_no": "CRLMC/3504/2013",
+      "date_of_receiving": "MR. JUSTICE MURAHARI SRI RAMAN",
+      "filed_by": "30-09-2024",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "3",
+      "document_no": "CRLMC/3504/2013",
+      "date_of_receiving": "MISS JUSTICE SAVITRI RATHO",
+      "filed_by": "03-02-2026",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "4",
+      "document_no": "CRLMC/3504/2013",
+      "date_of_receiving": "MISS JUSTICE SAVITRI RATHO",
+      "filed_by": "19-02-2026",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [],
+  "cnr": "ODHC010065842013"
+}

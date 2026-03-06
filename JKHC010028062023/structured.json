@@ -1,0 +1,289 @@
+{
+  "cnr": "JKHC010028062023",
+  "filing": {
+    "filing_date": "12-06-2023",
+    "filing_number": "WP(C) /2163/2023"
+  },
+  "registration": {
+    "registration_date": "12-06-2023",
+    "registration_number": "WP(C) /1506/2023"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+    "bench_type": "SINGLE BENCH",
+    "judicial_branch": "OTHER WRIT PETITION (OWP)",
+    "case_status": "CASE DISPOSED",
+    "state": "JAMMU & KASHMIR",
+    "district": "BARAMULLA",
+    "decision_date": "29-08-5000",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "KEFAYAT AHMAD SOFI",
+      "advocates": [
+        "MR SHAH ASHIQ HUSSAIN"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "UNION TERRITORY OF J AND K AND OTHERS. (REVENUE DEPARTMENT)",
+      "advocates": []
+    },
+    {
+      "name": "Divisional Commissioner Kashmir Srinagar",
+      "advocates": []
+    },
+    {
+      "name": "Deputy Commissioner Baramulla",
+      "advocates": []
+    },
+    {
+      "name": "Sub Divisional Magistrate Pattan Baramulla",
+      "advocates": []
+    },
+    {
+      "name": "Tehsildar Pattan Baramulla",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "LAMBARDARI ACT",
+      "article": "",
+      "section": "12"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "SUPPLEMENTARY-1 CAUSELIST",
+      "judge": "HON'BLE THE CHIEF JUSTICE TASHI RABSTAN",
+      "purpose": "FOR ADMISSION FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "14-06-2023"
+    },
+    {
+      "cause_list": "SUPPLEMENTARY-1 CAUSELIST",
+      "judge": "HON'BLE THE CHIEF JUSTICE TASHI RABSTAN",
+      "purpose": "FOR TAKING STEPS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "25-08-2023"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "REGISTRAR JUDICIAL",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "22-09-2023"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE WASIM SADIQ NARGAL",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "08-12-2023"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE ATUL SREEDHARAN",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "01-03-2024"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "15-05-2024"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "24-07-2024"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE VINOD CHATTERJI KOUL",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "25-10-2024"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "13-12-2024"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MS. JUSTICE MOKSHA KHAJURIA KAZMI",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "07-03-2025"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE M. K. HANJURA",
+      "purpose": "FOR FURTHER PROCEEDINGS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "16-05-2025"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE MOHD YOUSUF WANI",
+      "purpose": "Revoked",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "16-05-2025"
+    },
+    {
+      "cause_list": "SUPPLEMENTARY-2 CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "07-07-2025"
+    },
+    {
+      "cause_list": "REGULAR CAUSELIST",
+      "judge": "HON'BLE MR. JUSTICE WASIM SADIQ NARGAL",
+      "purpose": "FOR ADMISSION NON FRESH",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "30-07-2025"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE MOHD YOUSUF WANI",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE THE CHIEF JUSTICE TASHI RABSTAN",
+      "order_date": "14-06-2023"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "REGISTRAR JUDICIAL",
+      "order_date": "25-08-2023"
+    },
+    {
+      "order_number": "3",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE VINOD CHATTERJI KOUL",
+      "order_date": "01-03-2024"
+    },
+    {
+      "order_number": "4",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "order_date": "19-04-2024"
+    },
+    {
+      "order_number": "5",
+      "order_on": "CM/1862/2024",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "order_date": "19-04-2024"
+    },
+    {
+      "order_number": "6",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE PUNEET GUPTA",
+      "order_date": "25-10-2024"
+    },
+    {
+      "order_number": "7",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE MOHD YOUSUF WANI",
+      "order_date": "07-03-2025"
+    },
+    {
+      "order_number": "8",
+      "order_on": "CM/1449/2025",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "18-03-2025"
+    },
+    {
+      "order_number": "9",
+      "order_on": "CM/1714/2025",
+      "judge": "HON'BLE MR. JUSTICE JAVED IQBAL WANI",
+      "order_date": "07-04-2025"
+    },
+    {
+      "order_number": "10",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "16-05-2025"
+    },
+    {
+      "order_number": "11",
+      "order_on": "WP(C)/1506/2023",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "order_date": "18-07-2025"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "25",
+      "received_date": "06-11-2023",
+      "filed_by": "UNION TERRITORY OF J AND K AND OTHERS. REVENUE DEPARTMENT",
+      "advocate": "MR. ALLA UD DIN GANAI",
+      "type": "OBJECTIONS"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "12-06-2023",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": ""
+  },
+  "subordinate_court": {
+    "name": "",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

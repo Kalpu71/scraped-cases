@@ -1,0 +1,101 @@
+{
+  "case_details": {
+    "filing_number": "CO /29/2026",
+    "filing_date": "26-02-2026",
+    "registration_number": "CO /29/2026",
+    "registration_date": "26-02-2026",
+    "cnr_number": "WBCHCJ-000957-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "02nd March 2026",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISPOSED",
+    "coram": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "RULE SECTION",
+    "state": "West Bengal",
+    "district": "JALPAIGURI"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) SANTOSH KUMAR MOHANTY    DIGANTA GHOSH"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) NASIR AHAMED"
+    }
+  ],
+  "acts": {
+    "act_title": "Code of Civil Procedure Act ,1908",
+    "section": "N/A"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-03-2026",
+      "purpose_of_hearing": "CIVIL MOTION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Daily List",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "NEW MOTION"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CO/29/2026",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "order_date": "02-03-2026"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CO/29/2026",
+      "judge": "HON'BLE JUSTICE REETOBROTO KUMAR MITRA",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "26-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "WBCHCJ0009572026"
+}

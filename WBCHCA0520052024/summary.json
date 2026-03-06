@@ -1,0 +1,109 @@
+{
+  "cnr": "WBCHCA0520052024",
+  "summary": "This criminal case, filed on October 8, 2024, in the High Court at Calcutta, West Bengal, involved a request to cancel bail. The petitioners, Marfat Sekh @ Marfat Sk. and Nur Nehar Sekh @ Nur Nehar Gazi, sought to revoke the bail previously granted to some of the respondents, including Nur Hossain Sk., Josim Sk., Kamaluddin Sekh, and Aminuddin Sekh, as well as the State of West Bengal. This action was brought under Section 480(5) of The Bharatiya Nagarik Suraksha Sanhita, 2023, which allows a court to cancel a person's bail under certain circumstances.\n\nThe case was heard by the Criminal Section of the court. In initial hearings, starting on November 6, 2024, Justice Suvra Ghosh instructed the petitioners to provide copies of their application to the opposing parties. On February 12, 2025, the court noted that the private opposing parties had not yet been fully served. The court also directed the private opposing parties to continue following the conditions of their original bail, and asked the State to submit a report on the petitioners' behavior since their bail was granted.\n\nOn March 20, 2025, the petitioners confirmed they had served the documents, but the private opposing parties did not appear. The State's lawyer requested more time to submit the required report.\n\nFinally, on March 5, 2026, the case was decided by Justice Tirthankar Ghosh. The court reviewed the application to cancel bail, considering witness statements, an injury report, and the fact that a charge-sheet had been filed. Although the court observed that the Magistrate had granted bail without properly reviewing the case diary, it ultimately chose not to cancel the bail. This decision was made considering the delay that had occurred and the information already available in the case diary. The State's report was officially recorded, and the case diary was returned.\n\nThe case has now been disposed of, meaning it is closed.",
+  "order_summary": [
+    {
+      "order_date": "17-01-2025",
+      "summary": "The court directed the petitioners to serve a copy of their application and its attachments to the opposing parties and to submit proof of this service by the next hearing date. The case is scheduled to be heard again on February 12, 2025.",
+      "order_number": "CRM (SB) 143 of 2024",
+      "judges": [
+        "Suvra Ghosh"
+      ],
+      "petitioners": [
+        "Marfat Sekh @ Margat Sk.",
+        "anr."
+      ],
+      "respondents": [],
+      "court_name": "",
+      "court_type": "",
+      "court_location": "",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Prosenjit Mukherjee",
+        "Sourav Pal"
+      ],
+      "respondents_advocate": []
+    },
+    {
+      "order_date": "12-02-2025",
+      "summary": "The court noted that the petitioners had not yet fully served the private opposing parties. It postponed the case until March 20, 2025, and instructed the private opposing parties to follow the bail conditions set in an earlier order from September 23, 2024. The State was also asked to provide a detailed report on the petitioners' behavior since they were granted bail.",
+      "order_number": "C.R.M. (SB) 143 of 2024",
+      "judges": [
+        "Suvra Ghosh"
+      ],
+      "petitioners": [
+        "Marfat Sekh @ Marfat Sk.",
+        "Anr."
+      ],
+      "respondents": [],
+      "court_name": "",
+      "court_type": "",
+      "court_location": "",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Prosenjit Mukherjee",
+        "Sourav Pal",
+        "Manisha Mondal",
+        "Babita Pramanick"
+      ],
+      "respondents_advocate": [
+        "Bidyut Kr. Roy",
+        "Baishakhi Chatterjee"
+      ]
+    },
+    {
+      "order_date": "20-03-2025",
+      "summary": "The court confirmed that the petitioners had filed their proof of service. However, no one from the private opposing party appeared in court. The State's lawyer asked for more time to submit a report previously requested by the court. The case will be heard again on April 28, 2025.",
+      "order_number": "CRM (SB) 143 of 2024",
+      "judges": [
+        "Suvra Ghosh"
+      ],
+      "petitioners": [
+        "Marfat Sekh @ Marfat Sk",
+        "another"
+      ],
+      "respondents": [],
+      "court_name": "",
+      "court_type": "",
+      "court_location": "",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Prosenjit Mukherjee",
+        "Sourav Pal"
+      ],
+      "respondents_advocate": [
+        "Bidyut Kumar Ray",
+        "Baishakhi Chatterjee"
+      ]
+    },
+    {
+      "order_date": "05-03-2026",
+      "summary": "The court reviewed an application to cancel bail. It considered statements from witnesses, an injury report, and the fact that a charge-sheet had been filed. While the court noted issues with the Magistrate granting bail without considering the case diary, it decided not to interfere with the bail order given the delay and the availability of materials in the case diary. The report submitted by the State was kept on record, and the case diary was returned to the State's advocate.",
+      "order_number": "C.R.M. (SB) 143 of 2024",
+      "judges": [
+        "Tirthankar Ghosh"
+      ],
+      "petitioners": [
+        "Marfat Sekh @ Marfat Sk.",
+        "Anr."
+      ],
+      "respondents": [
+        "The State of West Bengal",
+        "Ors."
+      ],
+      "court_name": "",
+      "court_type": "",
+      "court_location": "",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Prosenjit Mukherjee",
+        "Sourav Pal",
+        "Babita Pramanik"
+      ],
+      "respondents_advocate": [
+        "Bidyut Kr. Ray",
+        "Baishakhi Chatterjee"
+      ]
+    }
+  ]
+}

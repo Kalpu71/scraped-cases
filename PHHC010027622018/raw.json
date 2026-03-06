@@ -1,0 +1,94 @@
+{
+  "case_details": {
+    "filing_number": "COCP /3100/2018",
+    "filing_date": "25-09-2018",
+    "registration_number": "COCP /3100/2018",
+    "registration_date": "25-09-2018",
+    "cnr_number": "PHHC01-002762-2018"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISPOSED OF",
+    "coram": "MRS. JUSTICE ALKA SARIN",
+    "bench_type": "Single",
+    "judicial_branch": "CIVIL REVISION BRANCH-I",
+    "state": "HARYANA",
+    "district": "FARIDABAD"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) RAKESH MALIK    Advocate- BS TEWATIA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) S S PRASAD AND ORS"
+    }
+  ],
+  "acts": {
+    "act_title": "No Acts defined",
+    "section": "---"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE INDERJIT SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-09-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE INDERJIT SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "COCP/3100/2018",
+      "judge": "MR. JUSTICE AUGUSTINE GEORGE MASIH",
+      "order_date": "27-09-2018"
+    },
+    {
+      "order_number": "2",
+      "order_on": "COCP/3100/2018",
+      "judge": "MS. JUSTICE NIRMALJIT KAUR",
+      "order_date": "22-11-2018"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "25-09-2018",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "PHHC010027622018"
+}

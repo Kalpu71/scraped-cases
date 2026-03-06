@@ -1,0 +1,30 @@
+{
+  "cnr": "HCMA010499452026",
+  "filing": {
+    "filing_date": "01-01-1900",
+    "filing_number": "N/A"
+  },
+  "registration": {
+    "registration_date": "01-01-1900",
+    "registration_number": "N/A"
+  },
+  "status": {
+    "stage": "Unknown",
+    "coram": "Unknown",
+    "bench_type": "Unknown",
+    "judicial_branch": "Unknown",
+    "case_status": "Unknown",
+    "state": "Unknown",
+    "district": "Unknown",
+    "decision_date": "N/A",
+    "first_hearing_date": "N/A",
+    "next_hearing_date": "N/A"
+  },
+  "petitioners": [],
+  "respondents": [],
+  "acts": [],
+  "hearings": [],
+  "orders": [],
+  "documents": [],
+  "objections": []
+}

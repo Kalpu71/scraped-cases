@@ -1,0 +1,129 @@
+{
+  "cnr": "GJHC240667082025",
+  "filing": {
+    "filing_date": "11-09-2025",
+    "filing_number": "MCA /29153/2025"
+  },
+  "registration": {
+    "registration_date": "23-12-2025",
+    "registration_number": "MCA /3086/2025"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+    "bench_type": "SINGLE",
+    "judicial_branch": "JUDICIAL",
+    "case_status": "CASE DISPOSED",
+    "state": "GUJARAT",
+    "district": "VADODARA",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "BHAVESH PRAVINCHANDRA RAJYAGURU",
+      "advocates": [
+        "MR SHIVAM R PANDEY",
+        "MR VEDANT AVADHOOT SUMANT"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "BHUMIBEN BHAVESH RAJYAGURU D/O KANTIBHAI PATEL",
+      "advocates": [
+        "MR. HARDEEP L MAHIDA",
+        "MS DIMPLE PATEL"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "act": "CIVIL PROCEDURE CODE, 1908",
+      "section": "00"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "OFFICE OBJECTIONS BOARD",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "purpose": "3600-FRESH MATTERS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-09-2025"
+    },
+    {
+      "cause_list": "DAILY",
+      "judge": "HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "purpose": "136-FOR REMOVAL OF OFFICE OBJECTIONS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "MCA/29153/2025",
+      "judge": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "order_date": "19-09-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "MCA/29153/2025",
+      "judge": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "order_date": "20-11-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "MCA/3086/2025",
+      "judge": "HONOURABLE MR. JUSTICE N.V.ANJARIA,HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "MCA/29153/2025",
+      "received_date": "19-09-2025",
+      "filed_by": "ADDITIONAL REGISTRAR (JUDICIAL)",
+      "advocate": ""
+    },
+    {
+      "sr_no": "2",
+      "document_number": "MCA/29153/2025",
+      "received_date": "20-11-2025",
+      "filed_by": "HONOURABLE MR. JUSTICE UMESH A. TRIVEDI,HONOURABLE MRS. JUSTICE M. K. THAKKER",
+      "advocate": ""
+    },
+    {
+      "sr_no": "3",
+      "document_number": "MCA/3086/2025",
+      "received_date": "05-03-2026",
+      "filed_by": "HONOURABLE MR. JUSTICE N.V.ANJARIA,HONOURABLE MR. JUSTICE DEVAN M. DESAI",
+      "advocate": ""
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "15-09-2025",
+      "objection": "1) 11. WHETHER THE PROVISION OF LAW UNDER WHICH THE MATTER IS FILED (sca clarify in index)",
+      "compliance_date": "15-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "2",
+      "scrutiny_date": "27-11-2025",
+      "objection": "1) 11. WHETHER THE PROVISION OF LAW UNDER WHICH THE MATTER IS FILED (prayer clarify)",
+      "compliance_date": "15-09-2025",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "3",
+      "scrutiny_date": "22-12-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

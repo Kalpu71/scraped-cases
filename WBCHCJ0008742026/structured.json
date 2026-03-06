@@ -1,0 +1,84 @@
+{
+  "cnr": "WBCHCJ0008742026",
+  "filing": {
+    "filing_date": "24-02-2026",
+    "filing_number": "WPA/321/2026"
+  },
+  "registration": {
+    "registration_date": "24-02-2026",
+    "registration_number": "WPA/320/2026"
+  },
+  "status": {
+    "stage": "",
+    "coram": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+    "bench_type": "Single Bench",
+    "judicial_branch": "MANDAMUS SECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "West Bengal",
+    "district": "COOCHBEHAR",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "02-03-2026",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "MUKTI DAS",
+      "advocates": [
+        "YOGESH TULSAN"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "THE STATE OF WEST BENGAL AND ORS",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "West Bengal Primary Education Act, 1973",
+      "article": "",
+      "section": ""
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "purpose": "NEW MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WPA/320/2026",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "24-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

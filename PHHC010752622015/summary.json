@@ -1,0 +1,36 @@
+{
+  "cnr": "PHHC010752622015",
+  "summary": "This case, numbered CWP/12047/2015, was filed by Balbir Singh and another against the State of Haryana & Ors. It was heard by the High Court of Punjab and Haryana in Chandigarh, dealing with a rejected claim for appointment and seniority.\n\nThe case was registered on May 29, 2015, and had multiple hearings over the years. On February 27, 2023, the court, with Mr. Justice Harnareh Singh Gill presiding, issued an order. It was noted during this hearing that one of the petitioners had passed away, so the case was no longer pursued for that individual.\n\nFor the remaining petitioner, the court did not make a decision on the core issues of the case itself. Instead, it directed the petitioner to submit a fresh request (representation) to the Director Elementary Education, Haryana. The court instructed that this representation must be decided within eight weeks. This decision should consider how similar cases, such as CWP-4344-2007, were resolved, where claims from similarly situated employees were accepted, leading to the assignment of seniority.\n\nFollowing this order, the court has marked the case as \"Disposed.\"",
+  "order_summary": [
+    {
+      "order_date": "27-02-2023",
+      "summary": "The court heard a petition regarding a rejected claim for appointment and seniority. It was noted that one petitioner had passed away, so the case was not pressed for him. Without delving into the case's merits, the court directed the remaining petitioner to submit a fresh representation to the Director Elementary Education, Haryana, which must be decided within eight weeks, considering how similar cases were resolved previously.",
+      "order_number": "CWP-12047-2015 (O&M)",
+      "judges": [
+        "HARNARESH SINGH GILL"
+      ],
+      "petitioners": [
+        "Balbir Singh and another"
+      ],
+      "respondents": [
+        "State of Haryana and another"
+      ],
+      "court_name": "High Court of Punjab and Haryana",
+      "court_type": "High Court",
+      "court_location": "Chandigarh",
+      "precedents": [
+        {
+          "case_number": "CWP-4344-2007",
+          "court_name": "High Court of Punjab and Haryana",
+          "purpose": "Order for similarly situated employees whose claims were considered and accepted, resulting in assignment of seniority."
+        }
+      ],
+      "petitioners_advocate": [
+        "Mr. Inder Pal Goyat"
+      ],
+      "respondents_advocate": [
+        "Ms. Tanushree Gupta"
+      ]
+    }
+  ]
+}

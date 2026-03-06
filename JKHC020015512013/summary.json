@@ -1,0 +1,483 @@
+{
+  "cnr": "JKHC020015512013",
+  "summary": "This is a civil case being heard by the High Court of Jammu & Kashmir and Ladakh in Jammu. The case was filed on November 27, 2013, by the Union of India (represented by the Officer Commanding, 52 R.C.C.) against the Zamindars of Villages Ladhwal and others. The matter appears to involve a dispute over land compensation related to an old land acquisition award for the By-Pass Batote road from 1999.\n\nOver time, the case has seen several proceedings. In February 2022, the court allowed an application to excuse a delay in filing the appeal, which was then admitted for a final hearing. However, the appeal was later dismissed on April 18, 2024, because the Union of India, the party bringing the appeal, failed to appear in court on multiple dates, suggesting they were no longer actively pursuing it.\n\nFollowing this, an application was filed to restore the dismissed appeal. This application was granted on May 31, 2024, and the appeal was reinstated to its original status, with the court noting that the government's lawyer was engaged in another case at the time of dismissal. In July 2024, the court raised a question about how the case could proceed in the name of \"Zamindars of villages\" without individual landowners formally seeking enhanced compensation. Later, in November 2024, the case was assigned to a different judge because the previous judge had issued the original award when serving at a lower court.\n\nOn December 11, 2025, the court instructed the Union of India's lawyer to calculate the amount owed under an earlier order from December 30, 2011, and to confirm how much money had already been deposited. As of the last hearing on February 12, 2026, these details had not yet been provided. The Union of India's lawyer requested one week to submit a sworn statement with the required information.\n\nThe case remains active and is scheduled for its next hearing on March 5, 2026.",
+  "order_summary": [
+    {
+      "order_date": "08-03-2020",
+      "summary": "The court could not hear the case due to lack of time, so it was postponed. The case will be heard next on April 6, 2021.",
+      "order_number": "CONC No. 283/2013 in MA No. 489/2013",
+      "judges": [
+        "Javed Iqbal Wani"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Ladhwal and Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU AND KASHMIR",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "02-08-2021",
+      "summary": "The court adjourned the case in the interest of justice. The next hearing is scheduled for August 23, 2021.",
+      "order_number": "CONC No. 283/2013 in MA No. 489/2013",
+      "judges": [
+        "RAJNESH OSWAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Ladhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah Malik"
+      ]
+    },
+    {
+      "order_date": "08-02-2022",
+      "summary": "The court allowed an application to excuse the delay in filing the appeal, as there was no objection from the other side. The main appeal was then taken up, admitted, and a notice was issued to the respondents, which their advocate accepted. The case is now listed for final hearing on February 15, 2022.",
+      "order_number": "CONC No. 283/2013 in MA No. 489/2013",
+      "judges": [
+        "RAJNESH OSWAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Village Ladhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "ASGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "23-02-2022",
+      "summary": "The court noted that no one was present for the respondents, so the case was postponed. It is scheduled to be heard next on April 11, 2022.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "RAJNESH OSWAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Sumant Sudan",
+        "Mr. Vishal Sharma",
+        "ASGI"
+      ],
+      "respondents_advocate": []
+    },
+    {
+      "order_date": "27-06-2022",
+      "summary": "The court ordered that Mr. Bari Abdullah's name be added to the official list of lawyers for the respondents. The case is now set to be heard on August 18, 2022.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "PUNEET GUPTA"
+      ],
+      "petitioners": [
+        "UOI"
+      ],
+      "respondents": [
+        "Zamindars of Vilages Ladhwal and ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "ASGI"
+      ],
+      "respondents_advocate": []
+    },
+    {
+      "order_date": "27-10-2022",
+      "summary": "The court could not take up the case for consideration due to a shortage of time. The case has been postponed and will be heard next on November 17, 2022.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "RAHUL BHARTI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "03-08-2023",
+      "summary": "The court confirmed that the case records have been received. The case is now listed for further consideration on September 12, 2023.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "RAJNESH OSWAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah",
+        "Mr. Ravi Abrol"
+      ]
+    },
+    {
+      "order_date": "21-11-2023",
+      "summary": "The court postponed the case because the advocate appearing for the petitioner requested an adjournment. The case will be listed before a different bench on December 12, 2024.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "VINOD CHATTERJI KOUL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal & Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Sumant Sudan",
+        "Mr. Eshaan Dadhichi",
+        "CGSC"
+      ],
+      "respondents_advocate": [
+        "Mr. Anil Sethi",
+        "Mr. Ravi Abrol",
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "26-12-2023",
+      "summary": "The court approved an application asking to include new parties in the appeal. The registry has been instructed to update the case title accordingly. The main appeal is scheduled for February 13, 2024.",
+      "order_number": "MA No.489/2013",
+      "judges": [
+        "MOKSHA KHAJURIA KAZMI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Laldhwal and others"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Sumant Sudan",
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Anil Sethi",
+        "Mr. Bari Abdullah",
+        "Mr. Nahem Sheikh"
+      ]
+    },
+    {
+      "order_date": "13-02-2024",
+      "summary": "The court adjourned the case because no one was present on behalf of the appellant. The case is now listed for further hearing on February 20, 2024.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "RAJNESH OSWAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal and ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah",
+        "Mr. Ravi Abrol"
+      ]
+    },
+    {
+      "order_date": "18-04-2024",
+      "summary": "The court dismissed the appeal because the appellant failed to appear in court on the previous hearing and again on this date. It appears the appellant has lost interest in pursuing the case, so the appeal is dismissed for not being pursued. Any temporary orders made earlier are also canceled.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "SANJEEV KUMAR"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal & Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [],
+      "respondents_advocate": [
+        "Mr. Anil Sethi",
+        "Mr. Ravi Abrol",
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "06-05-2024",
+      "summary": "The court noted an application seeking to restore a previously dismissed appeal. The original land acquisition award for By-Pass Batote road was passed in 1999, and a reference for enhanced compensation was heard without GREF being a party. The current appeal was dismissed on April 18, 2024, for non-prosecution. An application for restoration has been filed, and the court is checking if it's defect-free. The case is listed for further hearing on May 13, 2024.",
+      "order_number": "CM No. 2400/2024 in MA No. 489/2013",
+      "judges": [
+        "RAHUL BHARTI"
+      ],
+      "petitioners": [
+        "Zamindars of Villages, Ladhwal and others"
+      ],
+      "respondents": [
+        "Union of India"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Bari Abdullah"
+      ],
+      "respondents_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ]
+    },
+    {
+      "order_date": "13-05-2024",
+      "summary": "The court postponed the case because the mother of Mr. Bari Abdullah, the advocate for the applicants/respondents, passed away. The case is now scheduled to be heard on May 29, 2024.",
+      "order_number": "CM No. 2400/2024 in MA No. 489/2013",
+      "judges": [
+        "RAHUL BHARTI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Ladhwal and ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Amman Shafqat",
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "31-05-2024",
+      "summary": "The court granted an application to restore the appeal, which had previously been dismissed for non-prosecution on April 18, 2024. The dismissal occurred because the DSGI was engaged in another case. The appeal has been restored to its original status, including any temporary orders, and is now scheduled for hearing on July 9, 2024.",
+      "order_number": "CM No. 2504/2024 in MA No. 489/2013",
+      "judges": [
+        "RAHUL BHARTI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of villages Ladhwal and ors"
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "28-11-2024",
+      "summary": "The court addressed the case out of turn. The respondents' lawyer stated that the award had been passed by the judge presiding over this order when he was at the District Court, Ramban. The case was adjourned and will be listed before a different bench on December 12, 2024.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "M A CHOWDHARY"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Ladhwal & Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "09-07-2024",
+      "summary": "The court heard arguments from both sides. The judge raised a question for the respondents' counsel about how the case could be maintained in the name of 'Zamindars of villages' without the actual former land owners individually seeking enhanced compensation under the Jammu and Kashmir Land Acquisition Act. The case is listed for continuation, with an option to address the court virtually.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "RAHUL BHARTI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages Ladhwal, Batote and Tringla and Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI",
+        "Mr. Anishwar Chatterji Koul",
+        "CGSC"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah"
+      ]
+    },
+    {
+      "order_date": "13-11-2025",
+      "summary": "The court adjourned the case because the appellant's arguing counsel was not available. The case is now scheduled to be heard on November 20, 2025.",
+      "order_number": "MA No.489/2013",
+      "judges": [
+        "MOKSHA KHAJURIA KAZMI"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal & Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Eishaan Dadhichi",
+        "CGSC",
+        "Mr. Vishal Sharma",
+        "DSGI"
+      ],
+      "respondents_advocate": [
+        "Mr. Anil Sethi",
+        "Mr. Ravi Abrol",
+        "Mr. Davinder Kumar"
+      ]
+    },
+    {
+      "order_date": "11-12-2025",
+      "summary": "The court instructed the appellant's lawyer to calculate the amount due under the order from December 30, 2011, and to verify how much money has already been deposited with the court. The case is scheduled for further hearing on February 12, 2026.",
+      "order_number": "MA No.489/2013",
+      "judges": [
+        "MOKSHA KHAJURIA KAZMI"
+      ],
+      "petitioners": [
+        "UOI"
+      ],
+      "respondents": [
+        "Zamindars of Villages, Ladhwal and Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Vishal Sharma",
+        "DSGI",
+        "Mr. Eishaan Dadhichi",
+        "CGSC"
+      ],
+      "respondents_advocate": [
+        "Mr. Bari Abdullah",
+        "Mr. Ravi Abrol"
+      ]
+    },
+    {
+      "order_date": "12-02-2026",
+      "summary": "The court noted that its previous order from December 11, 2025, about calculation and deposit details, has not been followed. The petitioner's advocate requested one week to comply by submitting an affidavit with the required details. The case will be heard again on March 5, 2026.",
+      "order_number": "MA No. 489/2013",
+      "judges": [
+        "WASIM SADIQ NARGAL"
+      ],
+      "petitioners": [
+        "Union of India"
+      ],
+      "respondents": [
+        "Zmindra of Village Ladhwal and Ors."
+      ],
+      "court_name": "HIGH COURT OF JAMMU & KASHMIR AND LADAKH",
+      "court_type": "High Court",
+      "court_location": "Jammu",
+      "precedents": [],
+      "petitioners_advocate": [
+        "Mr. Sumant Sudan"
+      ],
+      "respondents_advocate": [
+        "Mr. Ravi Abrol",
+        "Mr. Bari Abdullah"
+      ]
+    }
+  ]
+}

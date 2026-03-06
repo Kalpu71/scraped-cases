@@ -1,0 +1,84 @@
+{
+  "cnr": "MLHC010002092026",
+  "filing": {
+    "filing_date": "02-03-2026",
+    "filing_number": "MC(WPC) /158/2026"
+  },
+  "registration": {
+    "registration_date": "02-03-2026",
+    "registration_number": "MC(WPC) /33/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "H. S. THANGKHIEW",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "case_status": "CASE DISPOSED",
+    "state": "MEGHALAYA",
+    "district": "EAST JAINTIA HILLS",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "MARSHALL BIAM R. KHARKRANG",
+      "advocates": []
+    }
+  ],
+  "respondents": [
+    {
+      "name": "THE ADMINISTRATIVE HEAD/JUDICIAL TESHKAR AND ORS.",
+      "advocates": [
+        "N.G. SHYLLA",
+        "SR. GA MEGHALAYA"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "act": "Other",
+      "article": "",
+      "section": "NA"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "SUPPLEMENTARY",
+      "judge": "HON'BLE MR. JUSTICE H. S. THANGKHIEW",
+      "purpose": "ORDERS",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE MR. JUSTICE H. S. THANGKHIEW",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "MC(WPC)/33/2026",
+      "judge": "HON'BLE MR. JUSTICE H. S. THANGKHIEW",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "02-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "case_details": {
+    "filing_number": "LPA /1809/2017",
+    "filing_date": "19-09-2017",
+    "registration_number": "LPA /1809/2017",
+    "registration_date": "19-09-2017",
+    "cnr_number": "PHHC01-118735-2017"
+  },
+  "case_status": {
+    "first_hearing_date": "20th September 2017",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISPOSED OF",
+    "coram": "MR. JUSTICE HARSIMRAN SINGH SETHI , MR. JUSTICE VIKAS SURI",
+    "bench_type": "Double",
+    "judicial_branch": "LPA SECTION",
+    "state": "PUNJAB",
+    "district": "LUDHIANA",
+    "not_before_me": "MR. JUSTICE R.P. NAGRATH"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) SIMARJIT SINGH BAINS    Advocate- HARSH BUNGER"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF PUNJAB AND OTHERS"
+    }
+  ],
+  "acts": {
+    "act_title": "No Acts defined",
+    "section": "---"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-09-2017",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MS. JUSTICE RITU BAHRI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MS. JUSTICE RITU BAHRI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-08-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE RAMENDRA JAIN , MR. JUSTICE MAHABIR SINGH SINDHU",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-04-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE RAMENDRA JAIN , MR. JUSTICE MAHABIR SINGH SINDHU",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-02-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-10-2017",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-10-2017",
+      "purpose_of_hearing": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE RAJ SHEKHAR ATTRI",
+      "order_date": "20-09-2017"
+    },
+    {
+      "order_number": "2",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE AVNEESH JHINGAN",
+      "order_date": "03-10-2017"
+    },
+    {
+      "order_number": "3",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE RAJ SHEKHAR ATTRI",
+      "order_date": "25-10-2017"
+    },
+    {
+      "order_number": "4",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE MAHABIR SINGH SINDHU",
+      "order_date": "21-08-2018"
+    },
+    {
+      "order_number": "5",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE DEEPAK SIBAL,MR. JUSTICE DEEPAK MANCHANDA",
+      "order_date": "20-04-2024"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "19-09-2017",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "PHHC011187352017"
+}

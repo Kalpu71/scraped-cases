@@ -1,0 +1,175 @@
+{
+  "case_details": {
+    "filing_number": "CWP /12047/2015",
+    "filing_date": "29-05-2015",
+    "registration_number": "CWP /12047/2015",
+    "registration_date": "29-05-2015",
+    "cnr_number": "PHHC01-075262-2015"
+  },
+  "case_status": {
+    "first_hearing_date": "29th June 2015",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISPOSED OF",
+    "coram": "MR. JUSTICE TRIBHUVAN DAHIYA",
+    "bench_type": "Single",
+    "judicial_branch": "WRITS -I BRANCH",
+    "state": "HARYANA",
+    "district": "SIRSA"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) BALBIR SINGH AND ANR    Advocate- INDER PAL GOYAT"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF HARYANA & ORS"
+    }
+  ],
+  "acts": {
+    "act_title": "No Acts defined",
+    "section": "---"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE ARUN MONGA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "29-06-2015",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE DARSHAN SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE DARSHAN SINGH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-10-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MRS. JUSTICE RAJ RAHUL GARG",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-07-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE AUGUSTINE GEORGE MASIH",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-02-2018",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE ARUN PALLI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "30-10-2017",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MRS. JUSTICE REKHA MITTAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-04-2017",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE HARMINDER SINGH MADAAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "12-12-2016",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE DR. SHEKHER DHAWAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-07-2016",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE AVNEESH JHINGAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-01-2016",
+      "purpose_of_hearing": ""
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "MR. JUSTICE AVNEESH JHINGAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-09-2015",
+      "purpose_of_hearing": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CWP/12047/2015",
+      "judge": "MR. JUSTICE AMIT RAWAL",
+      "order_date": "29-06-2015"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CWP/12047/2015",
+      "judge": "MR. JUSTICE DEEPAK SIBAL",
+      "order_date": "10-09-2015"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CWP/12047/2015",
+      "judge": "MR. JUSTICE DEEPAK SIBAL",
+      "order_date": "19-01-2016"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CWP/12047/2015",
+      "judge": "MR. JUSTICE ARUN PALLI",
+      "order_date": "15-02-2018"
+    },
+    {
+      "order_number": "5",
+      "order_on": "CWP/12047/2015",
+      "judge": "MR. JUSTICE HARNARESH SINGH GILL",
+      "order_date": "27-02-2023"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "29-05-2015",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "PHHC010752622015"
+}

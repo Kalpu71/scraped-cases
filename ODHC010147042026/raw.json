@@ -1,0 +1,105 @@
+{
+  "case_details": {
+    "filing_number": "CRLMC /6185/2026",
+    "filing_date": "24-02-2026",
+    "registration_number": "CRLMC /659/2026",
+    "registration_date": "24-02-2026",
+    "cnr_number": "ODHC01-014704-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Disposed Off",
+    "coram": "DR. JUSTICE S.K. PANIGRAHI",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Criminal Section",
+    "state": "ORISSA",
+    "district": "Nayagarh"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) RUDRA PRASAD RATH    Advocate- HARI KRUSHNA PANIGRAHI, X, R.K.PADHI2)  RAJENDRA PRASAD RATH3)  SRIMATI SUDHANSUBALA RATH"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF ODISHA      2)  VICTIM"
+    }
+  ],
+  "acts": {
+    "act_title": "CRIMINAL PROCEDURE CODE, 1973",
+    "section": "482"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Weekly Daily",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "FRESH ADMISSION - CRLMC U/S 482 Cr.P.C."
+    },
+    {
+      "cause_list_type": "",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRLMC/659/2026",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "CRLMC/659/2026",
+      "date_of_receiving": "DR. JUSTICE S.K. PANIGRAHI",
+      "filed_by": "05-03-2026",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "24-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "ODHC010147042026"
+}

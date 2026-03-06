@@ -1,0 +1,212 @@
+{
+  "case_details": {
+    "filing_number": "SCA /32247/2023",
+    "filing_date": "20-10-2023",
+    "registration_number": "SCA /18982/2023",
+    "registration_date": "25-10-2023",
+    "cnr_number": "GJHC24-070993-2023"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--53-ALLOWED / GRANTED @ ADM.STAGE",
+    "coram": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+    "bench_type": "SINGLE",
+    "judicial_branch": "JUDICIAL",
+    "state": "GUJARAT",
+    "district": "SURAT"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) DAKSHIN GUJARAT VIJ COMPANY LIMITED    Advocate- NANAVATI & CO.(7105)"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) INDUS TOWERS LTD.    Advocate - MR RAJABHAI J GOGDA(3628)      2)  CONSUMER GRIEVANCE REDRESSAL FORUM    Advocate-DS AFF.NOT FILED (N)(11)"
+    }
+  ],
+  "acts": {
+    "act_title": "ELECTRICUTY ACT, 1910",
+    "section": "00"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-11-2023",
+      "purpose_of_hearing": "3600-FRESH MATTERS"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE NIRAL R. MEHTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-03-2026",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE NIRAL R. MEHTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-10-2025",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE NIRAL R. MEHTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-02-2026",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE NIRAL R. MEHTA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-10-2025",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-07-2025",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-04-2025",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-02-2025",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-12-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE SANGEETA K. VISHEN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "28-10-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE SANGEETA K. VISHEN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "29-08-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-07-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "15-04-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-03-2024",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    },
+    {
+      "cause_list_type": "DAILY",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-12-2023",
+      "purpose_of_hearing": "192-NOTICE & ADJOURNED MATTERS"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "SCA/18982/2023",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "order_date": "01-11-2023"
+    },
+    {
+      "order_number": "2",
+      "order_on": "SCA/18982/2023",
+      "judge": "HONOURABLE MS. JUSTICE VAIBHAVI D. NANAVATI",
+      "order_date": "11-03-2024"
+    },
+    {
+      "order_number": "3",
+      "order_on": "SCA/18982/2023",
+      "judge": "HONOURABLE MR. JUSTICE N.V.ANJARIA,HONOURABLE MR. JUSTICE ANIRUDDHA P. MAYEE",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "20-10-2023",
+      "objection": "1) 22. WHETHER COPIES ARE LEGIBLE AND WHETHER TYPED COPIES OF HAND WRITTEN  ANNEXURES FILED ? (DEFICIT 50/-)",
+      "compliance_date": "03-11-2023",
+      "receipt_date": ""
+    },
+    {
+      "srno": "2",
+      "scrunity_date": "25-10-2023",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "GJHC240709932023"
+}

@@ -1,0 +1,280 @@
+{
+  "case_details": {
+    "filing_number": "WP /10530/2024",
+    "filing_date": "29-01-2024",
+    "registration_number": "WP /2139/2024",
+    "registration_date": "30-01-2024",
+    "cnr_number": "HCMA01-015295-2024"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--DISMISSED",
+    "coram": "Honourable Mr Justice M.DHANDAPANI",
+    "bench_type": "Single Bench",
+    "judicial_branch": "WRITSECTION",
+    "state": "TAMIL NADU",
+    "district": "Chennai"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) K.SENTHILKUMAR    Advocate- A.Mohamed Ismail,V.CHANDRASEKARAN,V.CHANDRASEKARAN, T.VENUGOPAL,V.CHANDRASEKARAN"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) THE SECRETARY TO GOVERNMENT   Advocate- GOVT. ADVOCATE FOR R1 1123  2)  THE MANAGING DIRECTOR"
+    }
+  ],
+  "acts": {
+    "act_title": "OTHERS",
+    "section": "1"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "01-02-2024",
+      "purpose_of_hearing": "FOR ADMISSION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "24-02-2026",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-02-2026",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-01-2026",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-01-2026",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-12-2025",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FINAL HEARING CASES (WP)"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FINAL HEARING CASES (WP)"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FINAL HEARING CASES (WP)"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice A.D.JAGADISH CHANDIRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice A.D.JAGADISH CHANDIRA",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-07-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-06-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice C.V. KARTHIKEYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "04-06-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice C.V. KARTHIKEYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-04-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice C.V. KARTHIKEYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-04-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice C.V. KARTHIKEYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-03-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice C.V. KARTHIKEYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "06-03-2025",
+      "purpose_of_hearing": "SUSPENSION"
+    },
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "FOR ADMISSION"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP/2139/2024",
+      "judge": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "order_date": "01-02-2024"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WP/2139/2024",
+      "judge": "Honourable Mr Justice M.DHANDAPANI",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "Order Number",
+      "document_no": "Order on",
+      "date_of_receiving": "Judge",
+      "filed_by": "Order Date",
+      "advocate": "Order Details",
+      "document_filed": ""
+    },
+    {
+      "srno": "1",
+      "document_no": "WP/2139/2024",
+      "date_of_receiving": "Honourable  Mr Justice G.K. ILANTHIRAIYAN",
+      "filed_by": "01-02-2024",
+      "advocate": "View",
+      "document_filed": ""
+    },
+    {
+      "srno": "2",
+      "document_no": "WP/2139/2024",
+      "date_of_receiving": "Honourable Mr Justice M.DHANDAPANI",
+      "filed_by": "05-03-2026",
+      "advocate": "View",
+      "document_filed": ""
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "30-01-2024",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "HCMA010152952024"
+}

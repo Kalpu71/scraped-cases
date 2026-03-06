@@ -1,0 +1,116 @@
+{
+  "cnr": "HCBM030307122024",
+  "filing": {
+    "filing_date": "06-08-2024",
+    "filing_number": "APPLN /9121/2024"
+  },
+  "registration": {
+    "registration_date": "16-08-2024",
+    "registration_number": "APPLN /3569/2024"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI , HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+    "bench_type": "Division",
+    "judicial_branch": "Criminal",
+    "case_status": "CASE DISPOSED",
+    "state": "MAHARASHTRA",
+    "district": "AURANGABAD",
+    "decision_date": "",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "TUSHAR SUDAMRAO SELUKAR AND ANOTHER",
+      "advocates": [
+        "PARGHANE MADHUKAR M."
+      ]
+    },
+    {
+      "name": "MAYA SUDAMRAO SELUKAR",
+      "advocates": []
+    }
+  ],
+  "respondents": [
+    {
+      "name": "THE STATE OF MAHARASHTRA AND ANOTHER",
+      "advocates": []
+    },
+    {
+      "name": "RAJSHRI TUSHAR SELUKAR",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Criminal Procedure Code (Cr.PC)",
+      "article": "",
+      "section": "482"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Daily Supplementary",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI, HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "purpose": "FOR ADMISSION - FRESH - CRIMINAL SIDE MATTERS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "04-12-2024"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI, HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI, HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "purpose": "Revoked",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI, HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "Daily Supplementary",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI, HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "purpose": "FOR ADMISSION - FRESH - CRIMINAL SIDE MATTERS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "APPLN/3569/2024",
+      "judge": "HON'BLE SMT. JUSTICE VIBHA KANKANWADI,HON'BLE SHRI JUSTICE ROHIT W. JOSHI",
+      "order_date": "04-12-2024"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "1",
+      "received_date": "04-12-2024",
+      "filed_by": "RAJSHRI TUSHAR SELUKAR",
+      "advocate": "Shailesh Joshi",
+      "type": "Affidavit"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "16-08-2024",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

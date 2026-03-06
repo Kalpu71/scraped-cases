@@ -1,0 +1,144 @@
+{
+  "cnr": "WBCHCA0581412025",
+  "filing": {
+    "filing_date": "12-12-2025",
+    "filing_number": "CRM (A) /4343/2025"
+  },
+  "registration": {
+    "registration_date": "16-12-2025",
+    "registration_number": "CRM (A) /4301/2025"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "HON'BLE JUSTICE JAY SENGUPTA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINAL SECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "West Bengal",
+    "district": "JHARGRAM",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "19-12-2025",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "CHANDAN BADHUK",
+      "advocates": [
+        "NONIGOPAL CHAKRABORTY"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF WEST BENGAL",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "THE BHARATIYA NYAYA SANHITA,2023",
+      "article": "",
+      "section": "318(4)"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-12-2025"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-01-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "02-02-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-02-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-02-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-02-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "APPLICATION FOR ANTICIPATORY BAIL",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "16-01-2026"
+    },
+    {
+      "order_number": "2",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "03-02-2026"
+    },
+    {
+      "order_number": "3",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "11-02-2026"
+    },
+    {
+      "order_number": "4",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "16-02-2026"
+    },
+    {
+      "order_number": "5",
+      "order_on": "CRM (A)/4301/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "16-12-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

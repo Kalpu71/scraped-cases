@@ -1,0 +1,104 @@
+{
+  "cnr": "ODHC010147042026",
+  "filing": {
+    "filing_date": "24-02-2026",
+    "filing_number": "CRLMC /6185/2026"
+  },
+  "registration": {
+    "registration_date": "24-02-2026",
+    "registration_number": "CRLMC /659/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "DR. JUSTICE S.K. PANIGRAHI",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Criminal Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ORISSA",
+    "district": "Nayagarh",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "RUDRA PRASAD RATH",
+      "advocates": [
+        "HARI KRUSHNA PANIGRAHI",
+        "X",
+        "R.K.PADHI"
+      ]
+    },
+    {
+      "name": "RAJENDRA PRASAD RATH",
+      "advocates": []
+    },
+    {
+      "name": "SRIMATI SUDHANSUBALA RATH",
+      "advocates": []
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "VICTIM",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "CRIMINAL PROCEDURE CODE, 1973",
+      "article": "",
+      "section": "482"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Weekly Daily",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "purpose": "FRESH ADMISSION - CRLMC U/S 482 Cr.P.C.",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "CRLMC/659/2026",
+      "judge": "DR. JUSTICE S.K. PANIGRAHI",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "CRLMC/659/2026",
+      "received_date": "05-03-2026",
+      "filed_by": "",
+      "advocate": "",
+      "type": ""
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "24-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": ""
+  }
+}

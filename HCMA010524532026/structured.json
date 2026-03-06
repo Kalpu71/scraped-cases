@@ -1,0 +1,147 @@
+{
+  "cnr": "HCMA010524532026",
+  "filing": {
+    "filing_date": "02-03-2026",
+    "filing_number": "CRL OP/13622/2026"
+  },
+  "registration": {
+    "registration_date": "03-03-2026",
+    "registration_number": "CRL OP/5690/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "Honourable Mr.Justice C.KUMARAPPAN",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINAL SECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "TAMIL NADU",
+    "district": "Salem",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "D.Gokul",
+      "advocates": [
+        "P.Tamilavel",
+        "R.Guru Prasad",
+        "K.M.Bhuvana",
+        "S.Mohan Raj"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "The State Represented by",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Bharatiya Nagarik Suraksha Sanhita",
+      "article": "",
+      "section": "439"
+    },
+    {
+      "act": "Bharatiya Nagarik Suraksha Sanhita",
+      "article": "",
+      "section": "483"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Motion List",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "IPC 307/BNS 109 (I) (BAIL)",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "CRL OP/5690/2026",
+      "judge": "Honourable Mr.Justice C.KUMARAPPAN",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "1",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "DOCKET"
+    },
+    {
+      "sr_no": "2",
+      "document_number": "2",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "Coding Sheet"
+    },
+    {
+      "sr_no": "3",
+      "document_number": "3",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "Petition"
+    },
+    {
+      "sr_no": "4",
+      "document_number": "4",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "Impugned Orders"
+    },
+    {
+      "sr_no": "5",
+      "document_number": "5",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "Copy of FIR"
+    },
+    {
+      "sr_no": "6",
+      "document_number": "6",
+      "received_date": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "type": "Memo of Appearance"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "03-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": "Unknown"
+  },
+  "subordinate_court": {
+    "name": "Unknown",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

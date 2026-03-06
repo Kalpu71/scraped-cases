@@ -1,0 +1,97 @@
+{
+  "cnr": "ODHC010091652026",
+  "filing": {
+    "filing_date": "04-02-2026",
+    "filing_number": "ABLAPL/3989/2026"
+  },
+  "registration": {
+    "registration_date": "06-02-2026",
+    "registration_number": "ABLAPL/1770/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "MR. JUSTICE R.K.PATTANAIK",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Criminal Section",
+    "case_status": "DISPOSED",
+    "state": "ORISSA",
+    "district": "Sambalpur",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "BISWANATH DASH",
+      "advocates": [
+        "ANANTA NARAYAN PATTANAYAK",
+        "P.AGARWAL",
+        "P.AGARWAL",
+        "P.AGARWAL"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "SANJAYA KUMAR AGRAWAL",
+      "advocates": [
+        "BYOMOKESH SAHOO",
+        "B.SAHOO"
+      ]
+    }
+  ],
+  "acts": [
+    {
+      "act": "Bharatiya Nagarik Suraksha Sanhita",
+      "article": "",
+      "section": "482"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Taken on board",
+      "judge": "MR. JUSTICE R.K.PATTANAIK",
+      "purpose": "FOR ORDERS",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE R.K.PATTANAIK",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "business_date": "",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "ABLAPL/1770/2026",
+      "judge": "MR. JUSTICE R.K.PATTANAIK",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "06-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "2",
+      "scrutiny_date": "06-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

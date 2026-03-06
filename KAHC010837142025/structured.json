@@ -1,0 +1,98 @@
+{
+  "cnr": "KAHC010837142025",
+  "filing": {
+    "filing_date": "18-12-2025",
+    "filing_number": "WP/38883/2025"
+  },
+  "registration": {
+    "registration_date": "18-12-2025",
+    "registration_number": "WP/38487/2025"
+  },
+  "status": {
+    "stage": "CASE DISPOSED",
+    "coram": "R DEVDAS",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Judicial Section",
+    "case_status": "CASE DISPOSED",
+    "state": "KARNATAKA",
+    "district": "",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "MR.SELVIKUMAR T",
+      "advocates": [
+        "SAMPATH A"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF KARNATAKA",
+      "advocates": []
+    },
+    {
+      "name": "TAHSILDAR",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Constitution of India",
+      "article": "",
+      "section": "226,227"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Cause List No. 1",
+      "judge": "S SUNIL DUTT YADAV",
+      "purpose": "FRESH MATTER/S",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-12-2025"
+    },
+    {
+      "cause_list": "",
+      "judge": "R DEVDAS",
+      "purpose": "Revoked",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "R DEVDAS",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#"
+    },
+    {
+      "cause_list": "",
+      "judge": "R DEVDAS",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#"
+    },
+    {
+      "cause_list": "Cause List No. 1",
+      "judge": "S SUNIL DUTT YADAV",
+      "purpose": "FRESH MATTER/S",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP/38487/2025",
+      "judge": "R DEVDAS",
+      "order_date": "29-01-2026"
+    }
+  ],
+  "documents": [],
+  "objections": []
+}

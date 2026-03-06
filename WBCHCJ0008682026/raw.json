@@ -1,0 +1,88 @@
+{
+  "case_details": {
+    "filing_number": "WPA /315/2026",
+    "filing_date": "24-02-2026",
+    "registration_number": "WPA /314/2026",
+    "registration_date": "24-02-2026",
+    "cnr_number": "WBCHCJ-000868-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "05th March 2026",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Uncontested--DISPOSED",
+    "coram": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+    "bench_type": "Single Bench",
+    "judicial_branch": "MANDAMUS SECTION",
+    "state": "West Bengal",
+    "district": "ALIPURDUAR"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) HASIBUR SHAIKH    MEGHANA JOSHI"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF WEST BENGAL AND ORS."
+    }
+  ],
+  "acts": {
+    "act_title": "West Bengal Primary Education Act ,1973",
+    "section": "NA"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "NEW MOTION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WPA/314/2026",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "24-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "WBCHCJ0008682026"
+}

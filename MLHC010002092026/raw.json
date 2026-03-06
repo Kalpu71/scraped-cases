@@ -1,0 +1,88 @@
+{
+  "case_details": {
+    "filing_number": "MC(WPC) /158/2026",
+    "filing_date": "02-03-2026",
+    "registration_number": "MC(WPC) /33/2026",
+    "registration_date": "02-03-2026",
+    "cnr_number": "MLHC01-000209-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Allowed",
+    "coram": "HON'BLE MR. JUSTICE H. S. THANGKHIEW",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "state": "MEGHALAYA",
+    "district": "EAST JAINTIA HILLS"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) MARSHALL BIAM    R. KHARKRANG"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) THE ADMINISTRATIVE HEAD/JUDICIAL TESHKAR AND ORS.    Advocate - N.G. SHYLLA, SR. GA MEGHALAYA"
+    }
+  ],
+  "acts": {
+    "act_title": "Other",
+    "section": "NA"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "SUPPLEMENTARY",
+      "judge": "HON&#039;BLE MR. JUSTICE H. S. THANGKHIEW",
+      "business_on_date": "",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "ORDERS"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON&#039;BLE MR. JUSTICE H. S. THANGKHIEW",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "MC(WPC)/33/2026",
+      "judge": "HON'BLE MR. JUSTICE H. S. THANGKHIEW",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "02-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "MLHC010002092026"
+}

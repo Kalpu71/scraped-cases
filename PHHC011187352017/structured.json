@@ -1,0 +1,131 @@
+{
+  "cnr": "PHHC011187352017",
+  "filing": {
+    "filing_date": "19-09-2017",
+    "filing_number": "LPA/1809/2017"
+  },
+  "registration": {
+    "registration_date": "19-09-2017",
+    "registration_number": "LPA/1809/2017"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "MR. JUSTICE HARSIMRAN SINGH SETHI, MR. JUSTICE VIKAS SURI",
+    "bench_type": "Double",
+    "judicial_branch": "LPA SECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "PUNJAB",
+    "district": "LUDHIANA",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "20-09-2017",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "SIMARJIT SINGH BAINS",
+      "advocates": [
+        "HARSH BUNGER"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF PUNJAB AND OTHERS",
+      "advocates": []
+    }
+  ],
+  "acts": [],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "20-09-2017"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "03-10-2017"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MR. JUSTICE KARAMJIT SINGH",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-10-2017"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE RAMENDRA JAIN , MR. JUSTICE MAHABIR SINGH SINDHU",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-02-2018"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE RAMENDRA JAIN , MR. JUSTICE MAHABIR SINGH SINDHU",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "19-04-2018"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MS. JUSTICE RITU BAHRI",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "21-08-2018"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE P.B. BAJANTHRI , MS. JUSTICE RITU BAHRI",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE RAJ SHEKHAR ATTRI",
+      "order_date": "20-09-2017"
+    },
+    {
+      "order_number": "2",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE AVNEESH JHINGAN",
+      "order_date": "03-10-2017"
+    },
+    {
+      "order_number": "3",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE RAJ SHEKHAR ATTRI",
+      "order_date": "25-10-2017"
+    },
+    {
+      "order_number": "4",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE MAHESH GROVER,MR. JUSTICE MAHABIR SINGH SINDHU",
+      "order_date": "21-08-2018"
+    },
+    {
+      "order_number": "5",
+      "order_on": "LPA/1809/2017",
+      "judge": "MR. JUSTICE DEEPAK SIBAL,MR. JUSTICE DEEPAK MANCHANDA",
+      "order_date": "20-04-2024"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "19-09-2017",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "cnr": "ODHC010167692022",
+  "filing": {
+    "filing_date": "14-03-2022",
+    "filing_number": "FAO /91/2022"
+  },
+  "registration": {
+    "registration_date": "15-03-2022",
+    "registration_number": "FAO /91/2022"
+  },
+  "status": {
+    "stage": "UNKNOWN",
+    "coram": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ORISSA",
+    "district": "Khordha",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "null",
+    "next_hearing_date": "null"
+  },
+  "petitioners": [
+    {
+      "name": "INDRAMANI SAHOO",
+      "advocates": [
+        "DILLIP KUMAR MOHAPATRA"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "DIRECTOR HIGHER SECONDARY EDUCATION ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "G.B OF BAHUGRAM JR. COLLEGE",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "ORISSA EDUCATION (AMENDMENT) ACT, 1994",
+      "article": "null",
+      "section": "24(C)"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Weekly Daily",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "purpose": "FOR HEARING U/O.XLI.R-11,C.P.C.",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "25-07-2023"
+    },
+    {
+      "cause_list": "",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "purpose": "Revoked",
+      "business_date": "04-09-2025",
+      "hearing_date": "04-09-2025"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE ADITYA KUMAR MOHAPATRA",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "FAO/91/2022",
+      "judge": "DR. JUSTICE S. MURALIDHAR (CJ)",
+      "order_date": "25-07-2023"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "FAO/91/2022",
+      "received_date": "25-07-2023",
+      "filed_by": "UNKNOWN",
+      "advocate": "UNKNOWN",
+      "type": "null"
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "15-03-2022",
+      "objection": "All Objections are Complied",
+      "compliance_date": "15-03-2022",
+      "receipt_date": "null"
+    }
+  ]
+}

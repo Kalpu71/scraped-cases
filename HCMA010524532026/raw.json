@@ -1,0 +1,137 @@
+{
+  "case_details": {
+    "filing_number": "CRL OP /13622/2026",
+    "filing_date": "02-03-2026",
+    "registration_number": "CRL OP /5690/2026",
+    "registration_date": "03-03-2026",
+    "cnr_number": "HCMA01-052453-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Uncontested--GRANTED",
+    "coram": "Honourable  Mr.Justice C.KUMARAPPAN",
+    "bench_type": "Single Bench",
+    "judicial_branch": "CRIMINALSECTION",
+    "state": "TAMIL NADU",
+    "district": "Salem"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) D.Gokul    P.Tamilavel, R.Guru Prasad,K.M.Bhuvana,S.Mohan Raj"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) The State Represented by"
+    }
+  ],
+  "acts": {
+    "act_title": "Bharatiya Nagarik Suraksha Sanhita",
+    "section": "439,483"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Motion List",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "IPC 307/BNS 109 (I) (BAIL)"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "CRL OP/5690/2026",
+      "judge": "Honourable  Mr.Justice C.KUMARAPPAN",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "srno": "1",
+      "document_no": "1",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "DOCKET"
+    },
+    {
+      "srno": "2",
+      "document_no": "2",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "Coding Sheet"
+    },
+    {
+      "srno": "3",
+      "document_no": "3",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "Petition"
+    },
+    {
+      "srno": "4",
+      "document_no": "4",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "Impugned Orders"
+    },
+    {
+      "srno": "5",
+      "document_no": "5",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "Copy of FIR"
+    },
+    {
+      "srno": "6",
+      "document_no": "6",
+      "date_of_receiving": "02-03-2026",
+      "filed_by": "D.Gokul",
+      "advocate": "",
+      "document_filed": "Memo of Appearance"
+    }
+  ],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "03-03-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "HCMA010524532026"
+}

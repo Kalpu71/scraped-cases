@@ -1,0 +1,157 @@
+{
+  "cnr": "WBCHCJ0010832025",
+  "filing": {
+    "filing_date": "26-02-2025",
+    "filing_number": "WPA/500/2025"
+  },
+  "registration": {
+    "registration_date": "26-02-2025",
+    "registration_number": "WPA/500/2025"
+  },
+  "status": {
+    "stage": "DISPOSED",
+    "coram": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+    "bench_type": "Single Bench",
+    "judicial_branch": "MANDAMUS SECTION",
+    "case_status": "DISPOSED",
+    "state": "West Bengal",
+    "district": "JALPAIGURI",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "04-03-2025",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "RUPAK BHOWAL AND ANR",
+      "advocates": [
+        "DEBORSHI DHAR"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "THE HIGH COURT ADMINISTRATION AND ORS",
+      "advocates": []
+    }
+  ],
+  "acts": [],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "NEW MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "04-03-2025"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE GAURANG KANTH",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-06-2025"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-02-2026"
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE AMRITA SINHA",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE GAURANG KANTH",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE AMRITA SINHA",
+      "purpose": "MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    },
+    {
+      "cause_list": "Daily List",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "purpose": "NEW MOTION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE JAY SENGUPTA",
+      "order_date": "04-03-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE AMRITA SINHA",
+      "order_date": "30-04-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE GAURANG KANTH",
+      "order_date": "10-06-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE AMRITA SINHA",
+      "order_date": "15-12-2025"
+    },
+    {
+      "order_number": "5",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "order_date": "26-02-2026"
+    },
+    {
+      "order_number": "6",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "order_date": "27-02-2026"
+    },
+    {
+      "order_number": "7",
+      "order_on": "WPA/500/2025",
+      "judge": "HON'BLE JUSTICE SHAMPA DUTT (PAUL)",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "26-02-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

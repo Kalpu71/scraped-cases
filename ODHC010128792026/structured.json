@@ -1,0 +1,126 @@
+{
+  "cnr": "ODHC010128792026",
+  "filing": {
+    "filing_date": "18-02-2026",
+    "filing_number": "WP(C) /7401/2026"
+  },
+  "registration": {
+    "registration_date": "25-02-2026",
+    "registration_number": "WP(C) /6378/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "MR. JUSTICE B. P. ROUTRAY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ORISSA",
+    "district": "Khordha",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "MARJINA BIBI",
+      "advocates": [
+        "SOURAV SUMAN BHUYAN",
+        "S.MOHAPATRA",
+        "S.SAHOO",
+        "S.K.ROUT",
+        "S.S.NAYAK"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "PRINCIPLE SECRETARY TO GOVT. OF ODISHA, URBAN AND HOUSING DEPT. OFFICE, BHUBANESWAR",
+      "advocates": []
+    },
+    {
+      "name": "BHUBANESWAR MUNICIPAL CORPORATION, BHUBANESWAR",
+      "advocates": []
+    },
+    {
+      "name": "COMMISSIONER, BHUBANESWAR MUNICIPAL CORPORATION, BHUBANESWAR",
+      "advocates": []
+    },
+    {
+      "name": "TAHASILDAR, BHUBANESWAR",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "CONSTITUTION OF INDIA, 1950",
+      "section": "226"
+    },
+    {
+      "act": "CONSTITUTION OF INDIA, 1950",
+      "section": "227"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Weekly Daily",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "FRESH ADMISSION",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "Disposed",
+      "business_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/6378/2026",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "25-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "2",
+      "scrutiny_date": "25-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "category": {
+    "category": "unknown"
+  },
+  "subordinate_court": {
+    "name": "",
+    "number": "",
+    "case_number": "",
+    "case_year": "",
+    "case_decision_date": "",
+    "state": "",
+    "district": ""
+  }
+}

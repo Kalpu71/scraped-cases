@@ -1,0 +1,71 @@
+{
+  "case_details": {
+    "filing_number": "FAO /4241/2017",
+    "filing_date": "24-04-2017",
+    "registration_number": "FAO /4241/2017",
+    "registration_date": "21-06-2017",
+    "cnr_number": "PHHC01-111857-2017"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--ALLOWED",
+    "coram": "MRS. JUSTICE SUDEEPTI SHARMA",
+    "judicial_branch": "CIVIL REVISION BRANCH-I",
+    "state": "PUNJAB",
+    "district": "BATHINDA"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) AMIR RAM @ MEER RAM    Advocate- INDERJIT SHARMA"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) TARSEM CHAND AND ORS"
+    }
+  ],
+  "acts": {
+    "act_title": "No Acts defined",
+    "section": "---"
+  },
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "FAO/4241/2017",
+      "judge": "MRS. JUSTICE SUDEEPTI SHARMA",
+      "order_date": "16-01-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "21-06-2017",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "PHHC011118572017"
+}

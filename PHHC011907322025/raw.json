@@ -1,0 +1,56 @@
+{
+  "case_details": {
+    "filing_number": "COCP /74372/2025",
+    "filing_date": "21-11-2025",
+    "registration_number": "COCP /5793/2025",
+    "registration_date": "21-11-2025",
+    "cnr_number": "PHHC01-190732-2025",
+    "e_filno": "APB20240003829C202500089",
+    "e_filing_date": "20-11-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "11th December 2025",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "--DISPOSED OF",
+    "coram": "MR. JUSTICE VIKAS BAHL",
+    "bench_type": "Single",
+    "judicial_branch": "CIVIL REVISION BRANCH-I",
+    "state": "PUNJAB",
+    "district": "ROPAR"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) NARINDER SAINI AND ORS    Advocate- V.K.SANDHIR"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) SH GURINDER SINGH SODHI AND ORS"
+    }
+  ],
+  "acts": [],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "COCP/5793/2025",
+      "judge": "MR. JUSTICE VIKAS BAHL",
+      "order_date": "24-12-2025"
+    }
+  ],
+  "documents": [],
+  "objections": [],
+  "cnr": "PHHC011907322025"
+}

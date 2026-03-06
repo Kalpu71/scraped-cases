@@ -1,0 +1,84 @@
+{
+  "cnr": "PHHC010027622018",
+  "filing": {
+    "filing_date": "25-09-2018",
+    "filing_number": "COCP/3100/2018"
+  },
+  "registration": {
+    "registration_date": "25-09-2018",
+    "registration_number": "COCP/3100/2018"
+  },
+  "status": {
+    "stage": "Case Disposed",
+    "coram": "MRS. JUSTICE ALKA SARIN",
+    "bench_type": "Single",
+    "judicial_branch": "CIVIL REVISION BRANCH-I",
+    "case_status": "CASE DISPOSED",
+    "state": "HARYANA",
+    "district": "FARIDABAD",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "RAKESH MALIK",
+      "advocates": [
+        "BS TEWATIA"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "S S PRASAD AND ORS",
+      "advocates": []
+    }
+  ],
+  "acts": [],
+  "hearings": [
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE INDERJIT SINGH",
+      "purpose": "",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-09-2018"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE INDERJIT SINGH",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "COCP/3100/2018",
+      "judge": "MR. JUSTICE AUGUSTINE GEORGE MASIH",
+      "order_date": "27-09-2018"
+    },
+    {
+      "order_number": "2",
+      "order_on": "COCP/3100/2018",
+      "judge": "MS. JUSTICE NIRMALJIT KAUR",
+      "order_date": "22-11-2018"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "25-09-2018",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

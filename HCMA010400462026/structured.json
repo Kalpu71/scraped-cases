@@ -1,0 +1,117 @@
+{
+  "cnr": "HCMA010400462026",
+  "filing": {
+    "filing_date": "04-12-2025",
+    "filing_number": "Arb Appln /29599/2026"
+  },
+  "registration": {
+    "registration_date": "27-02-2026",
+    "registration_number": "Arb Appln /506/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "Mr Justice SENTHILKUMAR RAMAMOORTHY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "ORIGINALSECTION",
+    "case_status": "CASE DISPOSED",
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "K Pannerselvam",
+      "advocates": [
+        "V.BALASUBRAMANI",
+        "S.NANDHINI",
+        "K.INDHUMATHI",
+        "L.UDAYARAJKUMAR",
+        "G.KAVITHA",
+        "V.VADIVELAN"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "Mr S Sathish",
+      "advocates": []
+    },
+    {
+      "name": "Mrs Suganthi",
+      "advocates": []
+    },
+    {
+      "name": "The Sub Registrar",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "Tamilnadu Drugs and Other Stores (Unlawful Possession) Act",
+      "section": "9"
+    }
+  ],
+  "hearings": [],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "Arb Appln/506/2026",
+      "judge": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [
+    {
+      "sr_no": "1",
+      "document_number": "Arb Appln/506/2026",
+      "received_date": "05-03-2026",
+      "filed_by": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "advocate": ""
+    }
+  ],
+  "objections": [
+    {
+      "sr_no": "2",
+      "scrutiny_date": "12-12-2025",
+      "objection": "Other Objection : 1. To file copy of the settlement deed date 25.07.2025 in Document No. 3492 of 2025. 2.To file General power of attorney date 31.07.2025 in Document no 3601 of 2025. 3. To verify the schedule. 4.To file agreement dated 31.08.2024 mentioned in prayambal portion. Above objection compliance before 12/01/2026",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "3",
+      "scrutiny_date": "07-01-2026",
+      "objection": "Other Objection : 1. Schedule differ with the Agreement. 2.In prayambal portion document dt wrongly mentioned. Correct MOU date to be mentioned. 3.In prayer Settlement deed wrongly mentioned. Above objection compliance before 06/02/2026",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "4",
+      "scrutiny_date": "29-01-2026",
+      "objection": "Other Objection : 1. Schedule verfiy with Settlement Deed dated 16.07.2025 or Power of Attorney dated 31.07.2025. 2. To verify the patta number in Settlement Deed dated 16.07.2025 and Power of Attorney dated 31.07.2025. 3.Prayer need corrections. 4.Applicant and Respondent 2 name and address not mentioned in Settlement Deed dated 16.07.2025 or Power of Attorney dated 31.07.2025 how to added in cause title. 5.In Affidavit Applicant signature in Tamil. Hence to obtained seal and signed from Commission of Oath. Above objection compliance before 29/02/2026",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "5",
+      "scrutiny_date": "27-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "sr_no": "6",
+      "scrutiny_date": "27-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}

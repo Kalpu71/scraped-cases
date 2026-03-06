@@ -1,0 +1,214 @@
+{
+  "case_details": {
+    "filing_number": "WP(C) /3394/2025",
+    "filing_date": "05-08-2025",
+    "registration_number": "WP(C) /2153/2025",
+    "registration_date": "07-08-2025",
+    "cnr_number": "JKHC02-004542-2025"
+  },
+  "case_status": {
+    "first_hearing_date": "08th August 2025",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Disposed Off",
+    "coram": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+    "bench_type": "Single Bench",
+    "judicial_branch": "OTHER WRIT PETITION (OWP)",
+    "state": "JAMMUKASHMIR",
+    "district": "JAMMU"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) ANOOP UPPAL AND OTHERS    K NIRMAL KOTWAL, RAJVEER SINGH"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) JAMMU MUNICIPAL CORPORATION TH ITS COMMISSIONER AND OTHERS    Advocate - MONIKA   KOHLI,    MONIKA KOHLI SR.AAG FOR R,PRIYANKA BHAT,RAVINDER GUPTA AAG FOR R"
+    }
+  ],
+  "acts": {
+    "act_title": "Article 226-Section103",
+    "section": "1A"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "",
+      "judge": "",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "08-08-2025",
+      "purpose_of_hearing": "FOR ADMISSION Before Notice"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Supplementary-2",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "RESERVE FOR JUDGEMENT"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "11-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAJNESH OSWAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-02-2026",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "30-12-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR. JUSTICE RAHUL BHARTI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-12-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MS.  JUSTICE MOKSHA KHAJURIA KAZMI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "09-12-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Supplementary-1",
+      "judge": "HON'BLE MS.  JUSTICE MOKSHA KHAJURIA KAZMI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-11-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MS.  JUSTICE MOKSHA KHAJURIA KAZMI",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "17-11-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "27-10-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Regular",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "10-10-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    },
+    {
+      "cause_list_type": "Supplementary-1",
+      "judge": "HON'BLE MR.  JUSTICE SANJAY DHAR",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "16-09-2025",
+      "purpose_of_hearing": "FOR ADMISSION After Notice"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE SANJAY DHAR",
+      "order_date": "08-08-2025"
+    },
+    {
+      "order_number": "2",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "16-09-2025"
+    },
+    {
+      "order_number": "3",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "10-10-2025"
+    },
+    {
+      "order_number": "4",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MS.  JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "27-10-2025"
+    },
+    {
+      "order_number": "5",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MS.  JUSTICE MOKSHA KHAJURIA KAZMI",
+      "order_date": "17-11-2025"
+    },
+    {
+      "order_number": "6",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "07-02-2026"
+    },
+    {
+      "order_number": "7",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "11-02-2026"
+    },
+    {
+      "order_number": "8",
+      "order_on": "WP(C)/2153/2025",
+      "judge": "HON'BLE MR.  JUSTICE WASIM SADIQ NARGAL",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": {
+    "srno": "Orders",
+    "document_no": "",
+    "date_of_receiving": "",
+    "filed_by": "",
+    "advocate": "",
+    "document_filed": ""
+  },
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "06-08-2025",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "JKHC020045422025"
+}

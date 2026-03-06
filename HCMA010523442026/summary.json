@@ -1,0 +1,37 @@
+{
+  "cnr": "HCMA010523442026",
+  "summary": "This case, registered as Criminal Original Petition No. 5710 of 2026, was handled by the High Court of Judicature at Madras in Tamil Nadu. The petitioners, Chellammal and Govindarajan, sought temporary release from custody, known as bail. They were represented by advocate T. Muruganantham. The case involved allegations under Section 296(b) of the Bharatiya Nyay Sanhita, which generally pertains to serious offenses such as attempt to murder, as well as BNS 109, which deals with abetment.\n\nThe petition was filed on February 3, 2026, and officially registered on March 3, 2026. On March 5, 2026, the matter was heard by Honourable Mr. Justice C. Kumarappan. The High Court granted bail to both Chellammal and Govindarajan. The court considered their age and noted that they did not appear to have direct involvement in the alleged attack, being identified as the parents of the main person accused in the case.\n\nAs conditions for their release, Chellammal and Govindarajan are each required to provide a bond for Rs. 25,000 with two guarantors. They must also report daily to the Dalli Police Station for a period of four weeks. The court referenced a Supreme Court ruling from 2005 to guide lower courts on how to proceed if bail conditions are not met.\n\nThe case has been disposed of by the High Court, meaning a final decision has been made regarding the bail request, and this particular matter is now closed.",
+  "order_summary": [
+    {
+      "order_date": "05-03-2026",
+      "summary": "The High Court granted bail to the two petitioners, Chellammal and Govindarajan, who were arrested in a case involving an alleged attack. They are required to be released on bail after executing a bond for Rs. 25,000 each with two sureties and must report daily to the Dalli Police Station for four weeks, among other conditions. The court considered their age and noted no specific direct involvement in the alleged crime for the petitioners, who are the parents of the main accused.",
+      "order_number": "CRL OP No. 5710 of 2026",
+      "judges": [
+        "C.KUMARAPPAN"
+      ],
+      "petitioners": [
+        "Chellammal S/o.Govindarajan",
+        "Govindarajan S/o.Sengodan"
+      ],
+      "respondents": [
+        "The Inspector of Police, Dalli Police Station, Tirupur District"
+      ],
+      "court_name": "The High Court of Judicature at Madras",
+      "court_type": "High Court",
+      "court_location": "Madras",
+      "precedents": [
+        {
+          "case_number": "(2005)13 SCC 283",
+          "court_name": "Supreme Court",
+          "purpose": "To guide the Magistrate/Trial Court on passing appropriate orders if bail conditions are breached, as if the conditions were imposed by the Magistrate/Trial Court itself."
+        }
+      ],
+      "petitioners_advocate": [
+        "M/s.T.Muruganantham"
+      ],
+      "respondents_advocate": [
+        "Mr. S. Vinoth Kumar"
+      ]
+    }
+  ]
+}

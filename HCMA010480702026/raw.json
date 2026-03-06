@@ -1,0 +1,96 @@
+{
+  "case_details": {
+    "filing_number": "Arb Appln /35485/2026",
+    "filing_date": "19-02-2026",
+    "registration_number": "Arb Appln /464/2026",
+    "registration_date": "26-02-2026",
+    "cnr_number": "HCMA01-048070-2026",
+    "e_filno": "ATN20220022861C202600074",
+    "e_filing_date": "19-02-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--WITHDRAWN DISMISSED",
+    "coram": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "ORIGINALSECTION",
+    "state": "TAMIL NADU"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) Tata Capital Ltd    M/S.N.K.VANAN, ,M.Usha Nandini"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) Rajesh A"
+    }
+  ],
+  "acts": {
+    "act_title": "Arbitration and Conciliation Act, 1996",
+    "section": "9"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "FOR ADMISSION (SECTION 9 - ARBITRATION AND CONCILIATION ACT)"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    },
+    {
+      "cause_list_type": "Regular List",
+      "judge": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "07-04-2026",
+      "purpose_of_hearing": "FOR ADMISSION (SECTION 9 - ARBITRATION AND CONCILIATION ACT)"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "Arb Appln/464/2026",
+      "judge": "Honourable Mr Justice SENTHILKUMAR RAMAMOORTHY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "26-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "HCMA010480702026"
+}

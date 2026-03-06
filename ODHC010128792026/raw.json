@@ -1,0 +1,95 @@
+{
+  "case_details": {
+    "filing_number": "WP(C) /7401/2026",
+    "filing_date": "18-02-2026",
+    "registration_number": "WP(C) /6378/2026",
+    "registration_date": "25-02-2026",
+    "cnr_number": "ODHC01-012879-2026"
+  },
+  "case_status": {
+    "first_hearing_date": "",
+    "decision_date": "05th March 2026",
+    "case_status": "CASE DISPOSED",
+    "nature_of_disposal": "Contested--Disposed Off",
+    "coram": "MR. JUSTICE B. P. ROUTRAY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "state": "ORISSA",
+    "district": "Khordha"
+  },
+  "petitioner": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) MARJINA BIBI    SOURAV SUMAN BHUYAN, S.MOHAPATRA, S.SAHOO, S.K.ROUT, S.S.NAYAK"
+    }
+  ],
+  "respondent": [
+    {
+      "names": ""
+    },
+    {
+      "names": "1) STATE OF ODISHA      2)  PRINCIPLE SECRETARY TO GOVT. OF ODISHA, URBAN AND HOUSING DEPT. OFFICE, BHUBANESWAR3)  BHUBANESWAR MUNICIPAL CORPORATION, BHUBANESWAR4)  COMMISSIONER, BHUBANESWAR MUNICIPAL CORPORATION, BHUBANESWAR5)  TAHASILDAR, BHUBANESWAR"
+    }
+  ],
+  "acts": {
+    "act_title": "CONSTITUTION OF INDIA, 1950",
+    "section": "226,227"
+  },
+  "hearings": [
+    {
+      "cause_list_type": "Weekly Daily",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026",
+      "purpose_of_hearing": "FRESH ADMISSION"
+    },
+    {
+      "cause_list_type": "",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "business_on_date": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "",
+      "purpose_of_hearing": "Disposed"
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "Order Number",
+      "order_on": "Order on",
+      "judge": "Judge",
+      "order_date": "Order Date"
+    },
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/6378/2026",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "srno": "Sr.No.",
+      "scrunity_date": "Scrutiny Date",
+      "objection": "OBJECTION",
+      "compliance_date": "OBJECTION Compliance Date",
+      "receipt_date": "Receipt Date"
+    },
+    {
+      "srno": "1",
+      "scrunity_date": "25-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    },
+    {
+      "srno": "2",
+      "scrunity_date": "25-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ],
+  "cnr": "ODHC010128792026"
+}

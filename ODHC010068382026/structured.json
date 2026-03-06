@@ -1,0 +1,82 @@
+{
+  "cnr": "ODHC010068382026",
+  "filing": {
+    "filing_date": "28-01-2026",
+    "filing_number": "WP(C) /3833/2026"
+  },
+  "registration": {
+    "registration_date": "02-02-2026",
+    "registration_number": "WP(C) /3601/2026"
+  },
+  "status": {
+    "stage": "Disposed",
+    "coram": "MR. JUSTICE B. P. ROUTRAY",
+    "bench_type": "Single Bench",
+    "judicial_branch": "Civil Section",
+    "case_status": "CASE DISPOSED",
+    "state": "ORISSA",
+    "district": "Puri",
+    "decision_date": "05-03-2026",
+    "first_hearing_date": "",
+    "next_hearing_date": ""
+  },
+  "petitioners": [
+    {
+      "name": "BHASKAR BARAL",
+      "advocates": [
+        "SANJAY KUMAR PATRA"
+      ]
+    }
+  ],
+  "respondents": [
+    {
+      "name": "STATE OF ODISHA",
+      "advocates": []
+    },
+    {
+      "name": "R.T.O., BHUBANESWAR-I",
+      "advocates": []
+    }
+  ],
+  "acts": [
+    {
+      "act": "CONSTITUTION OF INDIA, 1950",
+      "article": "",
+      "section": "226,227"
+    }
+  ],
+  "hearings": [
+    {
+      "cause_list": "Weekly Daily",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "FRESH ADMISSION",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": "05-03-2026"
+    },
+    {
+      "cause_list": "",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "purpose": "Disposed",
+      "business": "https://hcservices.ecourts.gov.in/hcservices/main.php#",
+      "hearing_date": ""
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "1",
+      "order_on": "WP(C)/3601/2026",
+      "judge": "MR. JUSTICE B. P. ROUTRAY",
+      "order_date": "05-03-2026"
+    }
+  ],
+  "documents": [],
+  "objections": [
+    {
+      "sr_no": "1",
+      "scrutiny_date": "02-02-2026",
+      "objection": "All Objections are Complied",
+      "compliance_date": "",
+      "receipt_date": ""
+    }
+  ]
+}
